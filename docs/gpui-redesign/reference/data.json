@@ -1,0 +1,1761 @@
+{
+ "note": "Sample data and tables. The real app replaces the sample data with the Java worker.",
+ "CFG_DEFAULTS": {
+  "mode": "system",
+  "preset": "command",
+  "accent": "theme",
+  "glass": "solid",
+  "opacity": 75,
+  "corners": "soft",
+  "shell": "bash",
+  "ghost": true,
+  "aiGhost": false,
+  "check": true,
+  "popup": true,
+  "notify": true,
+  "uiSize": 0,
+  "zoom": 100,
+  "density": "comfortable",
+  "codeFont": "jetbrains",
+  "codeSize": 13,
+  "codeLh": 1.7,
+  "termSize": 13,
+  "termScheme": "theme",
+  "reduceMotion": false,
+  "reduceTransp": false,
+  "defView": "canvas",
+  "tips": true
+ },
+ "CFG_ALLOWED": {
+  "mode": [
+   "system",
+   "dark",
+   "light"
+  ],
+  "corners": [
+   "sharp",
+   "soft",
+   "round"
+  ],
+  "shell": [
+   "bash",
+   "zsh",
+   "fish",
+   "sh",
+   "nu"
+  ],
+  "ghost": [
+   true,
+   false
+  ],
+  "aiGhost": [
+   true,
+   false
+  ],
+  "check": [
+   true,
+   false
+  ],
+  "popup": [
+   true,
+   false
+  ],
+  "notify": [
+   true,
+   false
+  ],
+  "preset": [
+   "command",
+   "tokyo",
+   "gruvbox",
+   "nord",
+   "dracula",
+   "catppuccin",
+   "solarized",
+   "contrast"
+  ],
+  "accent": [
+   "theme",
+   "blue",
+   "violet",
+   "teal",
+   "pink"
+  ],
+  "glass": [
+   "solid",
+   "translucent",
+   "frosted"
+  ],
+  "uiSize": [
+   -1,
+   0,
+   1,
+   2
+  ],
+  "zoom": [
+   90,
+   100,
+   110,
+   120
+  ],
+  "density": [
+   "compact",
+   "comfortable"
+  ],
+  "codeFont": [
+   "jetbrains",
+   "fira",
+   "plex",
+   "system"
+  ],
+  "codeSize": [
+   12,
+   13,
+   14,
+   16,
+   18
+  ],
+  "codeLh": [
+   1.4,
+   1.7,
+   2
+  ],
+  "termSize": [
+   11,
+   12,
+   13,
+   14,
+   16
+  ],
+  "termScheme": [
+   "theme",
+   "midnight",
+   "solarized",
+   "paper"
+  ],
+  "reduceMotion": [
+   true,
+   false
+  ],
+  "reduceTransp": [
+   true,
+   false
+  ],
+  "defView": [
+   "guided",
+   "script",
+   "canvas"
+  ],
+  "tips": [
+   true,
+   false
+  ]
+ },
+ "SHELLS": {
+  "bash": {
+   "label": "Bash",
+   "ver": "5.3",
+   "bin": "/usr/bin/bash",
+   "bang": "#!/usr/bin/env bash",
+   "ext": ".sh",
+   "sign": "$",
+   "level": "Full",
+   "found": true,
+   "note": "Every view and every check"
+  },
+  "zsh": {
+   "label": "Zsh",
+   "ver": "5.9",
+   "bin": "/usr/bin/zsh",
+   "bang": "#!/usr/bin/env zsh",
+   "ext": ".zsh",
+   "sign": "%",
+   "level": "Full",
+   "found": true,
+   "note": "Every view and every check"
+  },
+  "fish": {
+   "label": "Fish",
+   "ver": "4.1",
+   "bin": "/usr/bin/fish",
+   "bang": "#!/usr/bin/env fish",
+   "ext": ".fish",
+   "sign": "❯",
+   "level": "Good",
+   "found": true,
+   "note": "Different variables and loops; fixes offered"
+  },
+  "sh": {
+   "label": "POSIX sh",
+   "ver": "dash 0.5",
+   "bin": "/usr/bin/sh",
+   "bang": "#!/bin/sh",
+   "ext": ".sh",
+   "sign": "$",
+   "level": "Good",
+   "found": true,
+   "note": "Most portable; no arrays or [[ ]]"
+  },
+  "nu": {
+   "label": "Nushell",
+   "ver": "0.109",
+   "bin": "~/.cargo/bin/nu",
+   "bang": "#!/usr/bin/env nu",
+   "ext": ".nu",
+   "sign": "〉",
+   "level": "Basic",
+   "found": true,
+   "note": "Every run needs your confirmation"
+  },
+  "pwsh": {
+   "label": "PowerShell",
+   "ver": "7.5",
+   "bin": "not installed",
+   "bang": "#!/usr/bin/env pwsh",
+   "ext": ".ps1",
+   "sign": "PS>",
+   "level": "Basic",
+   "found": false,
+   "note": "Not installed on this machine"
+  }
+ },
+ "BUILTINS": {
+  "common": [
+   "cd",
+   "echo",
+   "exit",
+   "pwd",
+   "test",
+   "true",
+   "false",
+   "printf",
+   "read",
+   "source",
+   "alias",
+   "export",
+   "set",
+   "unset",
+   "wait",
+   "jobs",
+   "exec",
+   "eval",
+   "clear",
+   "history",
+   "type",
+   "command"
+  ],
+  "bash": [
+   "declare",
+   "local",
+   "shopt",
+   "mapfile",
+   "let",
+   "trap",
+   "return",
+   "pushd",
+   "popd"
+  ],
+  "zsh": [
+   "typeset",
+   "setopt",
+   "autoload",
+   "print",
+   "local",
+   "trap",
+   "return"
+  ],
+  "fish": [
+   "string",
+   "math",
+   "functions",
+   "abbr",
+   "contains",
+   "count",
+   "status",
+   "return"
+  ],
+  "sh": [
+   "local",
+   "trap",
+   "return"
+  ],
+  "nu": [
+   "open",
+   "where",
+   "select",
+   "get",
+   "each",
+   "sort-by",
+   "first",
+   "last",
+   "save",
+   "str",
+   "http",
+   "let",
+   "mut",
+   "def",
+   "path",
+   "glob",
+   "ignore"
+  ],
+  "pwsh": [
+   "Get-ChildItem",
+   "Remove-Item",
+   "Get-Content",
+   "Select-String",
+   "Where-Object",
+   "ForEach-Object",
+   "Write-Output",
+   "Sort-Object",
+   "Select-Object",
+   "Set-Location"
+  ]
+ },
+ "ON_PATH": [
+  "ls",
+  "cat",
+  "cp",
+  "mv",
+  "rm",
+  "mkdir",
+  "rmdir",
+  "touch",
+  "chmod",
+  "chown",
+  "ln",
+  "find",
+  "grep",
+  "sed",
+  "awk",
+  "sort",
+  "uniq",
+  "wc",
+  "head",
+  "tail",
+  "cut",
+  "tr",
+  "tee",
+  "xargs",
+  "tar",
+  "gzip",
+  "gunzip",
+  "xz",
+  "zip",
+  "unzip",
+  "curl",
+  "wget",
+  "ping",
+  "ssh",
+  "scp",
+  "rsync",
+  "ss",
+  "ip",
+  "ps",
+  "top",
+  "kill",
+  "pkill",
+  "pgrep",
+  "free",
+  "df",
+  "du",
+  "mount",
+  "umount",
+  "lsblk",
+  "dd",
+  "mkfs",
+  "systemctl",
+  "journalctl",
+  "dnf",
+  "git",
+  "make",
+  "man",
+  "less",
+  "nano",
+  "vim",
+  "env",
+  "sudo",
+  "date",
+  "uptime",
+  "whoami",
+  "id",
+  "hostname",
+  "stat",
+  "file",
+  "diff",
+  "which",
+  "gio",
+  "bash",
+  "zsh",
+  "fish",
+  "sh",
+  "nu",
+  "python3",
+  "node",
+  "podman",
+  "tmux",
+  "rg",
+  "fzf",
+  "jq",
+  "column",
+  "sleep",
+  "time",
+  "basename",
+  "dirname",
+  "realpath",
+  "crontab",
+  "dnf"
+ ],
+ "MISSING": {
+  "bat": [
+   "bat",
+   "cat with colors and line numbers"
+  ],
+  "fd": [
+   "fd-find",
+   "an easier find"
+  ],
+  "lsd": [
+   "lsd",
+   "ls with icons and colors"
+  ],
+  "btop": [
+   "btop",
+   "a visual process monitor"
+  ],
+  "lazygit": [
+   "lazygit",
+   "Git in one screen"
+  ],
+  "yazi": [
+   "yazi",
+   "a fast file manager"
+  ],
+  "zoxide": [
+   "zoxide",
+   "jump to folders by part of the name"
+  ],
+  "htop": [
+   "htop",
+   "a process viewer"
+  ],
+  "shfmt": [
+   "shfmt",
+   "formats shell scripts"
+  ],
+  "tree": [
+   "tree",
+   "shows folders as a tree"
+  ],
+  "nmap": [
+   "nmap",
+   "scans a network"
+  ],
+  "ffmpeg": [
+   "ffmpeg-free",
+   "converts audio and video"
+  ],
+  "pwsh": [
+   "powershell",
+   "PowerShell"
+  ],
+  "tldr": [
+   "tldr",
+   "short command examples"
+  ],
+  "gh": [
+   "gh",
+   "GitHub from the terminal"
+  ]
+ },
+ "SUBS": {
+  "systemctl": [
+   [
+    "status",
+    "Show a service",
+    "Low"
+   ],
+   [
+    "restart",
+    "Restart a service",
+    "High"
+   ],
+   [
+    "start",
+    "Start a service",
+    "High"
+   ],
+   [
+    "stop",
+    "Stop a service",
+    "High"
+   ],
+   [
+    "enable",
+    "Start at boot",
+    "High"
+   ],
+   [
+    "disable",
+    "Don't start at boot",
+    "High"
+   ],
+   [
+    "list-units",
+    "List services",
+    "Low"
+   ]
+  ],
+  "git": [
+   [
+    "status",
+    "Show what changed",
+    "Low"
+   ],
+   [
+    "commit",
+    "Save staged changes",
+    "Medium"
+   ],
+   [
+    "add",
+    "Stage files",
+    "Medium"
+   ],
+   [
+    "push",
+    "Send commits to the remote",
+    "Medium"
+   ],
+   [
+    "pull",
+    "Get and merge remote commits",
+    "Medium"
+   ],
+   [
+    "checkout",
+    "Switch branch or restore files",
+    "Medium"
+   ],
+   [
+    "switch",
+    "Switch branch",
+    "Medium"
+   ],
+   [
+    "branch",
+    "List or make branches",
+    "Low"
+   ],
+   [
+    "log",
+    "Show commits",
+    "Low"
+   ],
+   [
+    "diff",
+    "Show changes",
+    "Low"
+   ],
+   [
+    "stash",
+    "Set changes aside",
+    "Medium"
+   ],
+   [
+    "reset",
+    "Move the branch or unstage",
+    "Medium"
+   ],
+   [
+    "restore",
+    "Undo file changes",
+    "High"
+   ],
+   [
+    "clone",
+    "Copy a repository",
+    "Medium"
+   ],
+   [
+    "clean",
+    "Delete untracked files",
+    "High"
+   ]
+  ],
+  "dnf": [
+   [
+    "install",
+    "Install packages",
+    "High"
+   ],
+   [
+    "remove",
+    "Remove packages",
+    "High"
+   ],
+   [
+    "upgrade",
+    "Update packages",
+    "High"
+   ],
+   [
+    "search",
+    "Search packages",
+    "Low"
+   ],
+   [
+    "info",
+    "Show a package",
+    "Low"
+   ],
+   [
+    "list",
+    "List packages",
+    "Low"
+   ]
+  ],
+  "podman": [
+   [
+    "ps",
+    "List containers",
+    "Low"
+   ],
+   [
+    "run",
+    "Start a container",
+    "Medium"
+   ],
+   [
+    "images",
+    "List images",
+    "Low"
+   ],
+   [
+    "stop",
+    "Stop a container",
+    "Medium"
+   ],
+   [
+    "logs",
+    "Show container output",
+    "Low"
+   ],
+   [
+    "pull",
+    "Download an image",
+    "Medium"
+   ]
+  ],
+  "tmux": [
+   [
+    "new",
+    "Start a session",
+    "Low"
+   ],
+   [
+    "attach",
+    "Go back to a session",
+    "Low"
+   ],
+   [
+    "ls",
+    "List sessions",
+    "Low"
+   ]
+  ]
+ },
+ "SERVICES": [
+  "nginx",
+  "sshd",
+  "postgresql",
+  "firewalld",
+  "NetworkManager",
+  "crond",
+  "redis",
+  "bluetooth"
+ ],
+ "TASKS": [
+  {
+   "t": "Clean up old files",
+   "d": "See exactly which ones would go",
+   "w": "clean cleanup remove delete old files logs free space tidy",
+   "icon": "M4 7h16M9 7V4.500h6V7M6 7l1 13h10l1-13M10 11v5M14 11v5",
+   "flow": {
+    "action": "trash"
+   }
+  },
+  {
+   "t": "Find text inside files",
+   "d": "Search every file in a folder",
+   "w": "find search text word inside files grep contains look for",
+   "icon": "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4M8 11h6",
+   "cmd": "grep -rni 'error' ./logs"
+  },
+  {
+   "t": "See what takes up space",
+   "d": "Biggest folders at the bottom",
+   "w": "space size big biggest large disk usage full storage",
+   "icon": "M4 6h16v4H4zM4 14h10v4H4zM17 16h3",
+   "cmd": "du -sh ./* | sort -h"
+  },
+  {
+   "t": "Stop a stuck program",
+   "d": "Pick it from a list",
+   "w": "stop kill stuck frozen slow program process app cpu memory",
+   "icon": "M8.500 4h7L20 8.500v7L15.500 20h-7L4 15.500v-7zM9.500 9.500l5 5M14.500 9.500l-5 5",
+   "page": "processes"
+  },
+  {
+   "t": "Save my changes in Git",
+   "d": "Choose files, write a message",
+   "w": "git save commit push changes code",
+   "icon": "M7 8.500v7M7 8.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM7 19.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500c0 3-4 3-9.500 5",
+   "page": "git"
+  },
+  {
+   "t": "Check if a service is running",
+   "d": "For example nginx",
+   "w": "service running status check nginx server up down",
+   "icon": "M4 13h4l2-6 4 11 2-5h4",
+   "cmd": "systemctl status nginx"
+  },
+  {
+   "t": "Find a file by name",
+   "d": "Lists matches, changes nothing",
+   "w": "find locate where file name lost",
+   "icon": "M6 4h8l4 4v12H6zM14 4v4h4",
+   "flow": {
+    "action": "print",
+    "cmp": "+",
+    "days": "0",
+    "path": ".",
+    "name": "*.py"
+   }
+  },
+  {
+   "t": "Compress old files",
+   "d": "Makes each one smaller",
+   "w": "compress zip gzip shrink smaller old files",
+   "icon": "M6 4h12v16H6zM12 4v3M12 9v2M12 13v3",
+   "flow": {
+    "action": "exec"
+   }
+  },
+  {
+   "t": "Make a backup",
+   "d": "Packs a folder into one file",
+   "w": "backup copy archive tar pack",
+   "icon": "M4 5h16v4H4zM6 9v10h12V9M10 13h4",
+   "cmd": "tar -czf backup.tar.gz ./src"
+  },
+  {
+   "t": "Check free disk space",
+   "d": "How full each disk is",
+   "w": "disk free space full left",
+   "icon": "M4 6h16v4H4zM4 14h10v4H4z",
+   "cmd": "df -h"
+  },
+  {
+   "t": "See which ports are open",
+   "d": "What is listening on this computer",
+   "w": "port ports open listening network",
+   "icon": "M5 7l4 5-4 5M12 17h7",
+   "cmd": "ss -tulpn"
+  },
+  {
+   "t": "Watch a log live",
+   "d": "New lines appear as they are written",
+   "w": "watch follow log live tail",
+   "icon": "M4 5h16v14H4zM8 10h8M8 14h5",
+   "cmd": "tail -f ./logs/app.log"
+  },
+  {
+   "t": "Look through my files",
+   "d": "Browse with a preview",
+   "w": "browse open files folder look explore",
+   "icon": "M4 6h6l2 2h8v11H4z",
+   "page": "files"
+  },
+  {
+   "t": "Learn what a command does",
+   "d": "Search the catalog",
+   "w": "learn help what command does explain manual",
+   "icon": "M5 4h10l4 4v12H5zM9 10h6M9 14h6",
+   "page": "catalog"
+  },
+  {
+   "t": "Change how the app looks",
+   "d": "Themes, text size, glass",
+   "w": "theme dark light color settings look text size font",
+   "icon": "M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M8 15v4",
+   "page": "settings"
+  }
+ ],
+ "SHORTCUTS": [
+  [
+   "Anywhere",
+   [
+    [
+     "Command bar",
+     "Ctrl+L"
+    ],
+    [
+     "Search history",
+     "Ctrl+R"
+    ],
+    [
+     "Terminal",
+     "Alt+T"
+    ],
+    [
+     "Sidebar",
+     "Ctrl+B"
+    ],
+    [
+     "These shortcuts",
+     "?"
+    ]
+   ]
+  ],
+  [
+   "Build",
+   [
+    [
+     "Flow",
+     "Alt+1"
+    ],
+    [
+     "Guided",
+     "Alt+2"
+    ],
+    [
+     "Script",
+     "Alt+3"
+    ],
+    [
+     "Split",
+     "Ctrl+\\"
+    ],
+    [
+     "Review",
+     "Ctrl+Enter"
+    ]
+   ]
+  ],
+  [
+   "While typing",
+   [
+    [
+     "Accept grey suggestion",
+     "→"
+    ],
+    [
+     "Accept completion",
+     "Tab"
+    ],
+    [
+     "Show completions",
+     "Ctrl+Space"
+    ],
+    [
+     "Previous command",
+     "↑"
+    ],
+    [
+     "Close a popup",
+     "Esc"
+    ]
+   ]
+  ]
+ ],
+ "LAYOUTS": {
+  "single": [
+   "Single",
+   1,
+   "1fr",
+   "1fr"
+  ],
+  "cols": [
+   "Side by side",
+   2,
+   "1fr 1fr",
+   "1fr"
+  ],
+  "rows": [
+   "Stacked",
+   2,
+   "1fr",
+   "1fr 1fr"
+  ],
+  "grid": [
+   "Four panes",
+   4,
+   "1fr 1fr",
+   "1fr 1fr"
+  ]
+ },
+ "ICONS": {
+  "home": "M4 11l8-7 8 7v9h-5v-6H9v6H4z",
+  "settings": "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1",
+  "review": "M12 4l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V7zM9 12l2 2 4-4",
+  "catalog": "M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z",
+  "manuals": "M5 4h10l4 4v12H5zM9 10h6M9 14h6",
+  "guided": "M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M8 15v4",
+  "script": "M5 7l4 5-4 5M12 17h7",
+  "canvas": "M4 6h7M4 12h16M4 18h11M11 4.500v3M17 9.500l3 2.500-3 2.500M15 16.500v3",
+  "terminal": "M4 5h16v14H4zM8 10l3 2-3 3M13 15h3",
+  "history": "M12 7v5l3 2M4 12a8 8 0 1 0 3-6.2M4 4v4h4",
+  "projects": "M4 6h6l2 2h8v11H4z",
+  "bookmarks": "M7 4h10v16l-5-4-5 4z",
+  "ai": "M12 4l1.8 5.2L19 11l-5.2 1.8L12 18l-1.8-5.2L5 11l5.2-1.8zM19 17v3M17.5 18.5h3",
+  "files": "M4 6h6l2 2h8v11H4zM8 13h8",
+  "processes": "M4 13h4l2-6 4 11 2-5h4",
+  "git": "M7 8.5v7M7 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM7 19.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500c0 3-4 3-8 5"
+ },
+ "CATALOG": [
+  {
+   "name": "ls",
+   "desc": "List directory contents",
+   "cat": "Files",
+   "risk": "Low",
+   "example": "ls -lah ./logs",
+   "opts": [
+    [
+     "-l",
+     "Long listing",
+     "Low"
+    ],
+    [
+     "-a",
+     "Include hidden files",
+     "Low"
+    ],
+    [
+     "-h",
+     "Human-readable sizes",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "find",
+   "desc": "Search for files in a directory tree",
+   "cat": "Search",
+   "risk": "Low",
+   "example": "find ./logs -type f -name '*.log' -mtime +7",
+   "opts": [
+    [
+     "-name",
+     "Match a name pattern",
+     "Low"
+    ],
+    [
+     "-type",
+     "Files or folders",
+     "Low"
+    ],
+    [
+     "-mtime",
+     "Changed n days ago",
+     "Low"
+    ],
+    [
+     "-print",
+     "Print each match",
+     "Low"
+    ],
+    [
+     "-exec",
+     "Run on each match",
+     "Medium"
+    ],
+    [
+     "-delete",
+     "Delete every match",
+     "High"
+    ]
+   ]
+  },
+  {
+   "name": "grep",
+   "desc": "Print lines that match patterns",
+   "cat": "Text",
+   "risk": "Low",
+   "example": "grep -rni 'error' ./logs",
+   "opts": [
+    [
+     "-r",
+     "Search inside folders",
+     "Low"
+    ],
+    [
+     "-i",
+     "Ignore case",
+     "Low"
+    ],
+    [
+     "-n",
+     "Show line numbers",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "du",
+   "desc": "Estimate disk space used",
+   "cat": "Storage",
+   "risk": "Low",
+   "example": "du -sh ./* | sort -h",
+   "opts": [
+    [
+     "-s",
+     "One total per item",
+     "Low"
+    ],
+    [
+     "-h",
+     "Human-readable sizes",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "ps",
+   "desc": "Show running processes",
+   "cat": "Processes",
+   "risk": "Low",
+   "example": "ps aux --sort=-%mem | head",
+   "opts": [
+    [
+     "aux",
+     "All processes, all users",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "systemctl",
+   "desc": "Control system services",
+   "cat": "System",
+   "risk": "Medium",
+   "example": "systemctl status nginx",
+   "opts": [
+    [
+     "status",
+     "Show a service",
+     "Low"
+    ],
+    [
+     "restart",
+     "Restart a service",
+     "High"
+    ]
+   ]
+  },
+  {
+   "name": "tar",
+   "desc": "Create and extract archives",
+   "cat": "Files",
+   "risk": "Medium",
+   "example": "tar -czf backup.tar.gz ./logs",
+   "opts": [
+    [
+     "-c",
+     "Create an archive",
+     "Low"
+    ],
+    [
+     "-x",
+     "Extract an archive",
+     "Medium"
+    ],
+    [
+     "-C",
+     "Extract into a folder",
+     "Medium"
+    ]
+   ]
+  },
+  {
+   "name": "curl",
+   "desc": "Transfer data from or to a server",
+   "cat": "Networking",
+   "risk": "Medium",
+   "example": "curl -fsS https://example.com/health",
+   "opts": [
+    [
+     "-f",
+     "Fail on HTTP errors",
+     "Low"
+    ],
+    [
+     "-s",
+     "Silent",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "ping",
+   "desc": "Check whether a host answers",
+   "cat": "Networking",
+   "risk": "Low",
+   "example": "ping -c 4 192.168.1.1",
+   "opts": [
+    [
+     "-c",
+     "Stop after n pings",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "chmod",
+   "desc": "Change file permissions",
+   "cat": "Permissions",
+   "risk": "High",
+   "example": "chmod -R g+w ./shared",
+   "opts": [
+    [
+     "-R",
+     "Apply to everything inside",
+     "High"
+    ]
+   ]
+  },
+  {
+   "name": "rm",
+   "desc": "Remove files or folders",
+   "cat": "Files",
+   "risk": "High",
+   "example": "rm -r ./tmp/cache",
+   "opts": [
+    [
+     "-r",
+     "Remove folders and contents",
+     "High"
+    ],
+    [
+     "-f",
+     "Never ask first",
+     "High"
+    ]
+   ]
+  },
+  {
+   "name": "mount",
+   "desc": "Attach a filesystem",
+   "cat": "Storage",
+   "risk": "Critical",
+   "example": "mount | column -t",
+   "opts": [
+    [
+     "(none)",
+     "Lists what is mounted",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "rg",
+   "desc": "Search text in files, fast",
+   "cat": "Search",
+   "risk": "Low",
+   "example": "rg 'error' ./logs",
+   "opts": [
+    [
+     "-i",
+     "Ignore case",
+     "Low"
+    ],
+    [
+     "-t",
+     "Only one file type",
+     "Low"
+    ],
+    [
+     "--hidden",
+     "Include hidden files",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "fd",
+   "desc": "Find files by name, simply",
+   "cat": "Search",
+   "risk": "Low",
+   "example": "fd '.log$' ./logs",
+   "opts": [
+    [
+     "-e",
+     "Match an extension",
+     "Low"
+    ],
+    [
+     "-H",
+     "Include hidden files",
+     "Low"
+    ],
+    [
+     "-x",
+     "Run on each match",
+     "Medium"
+    ]
+   ]
+  },
+  {
+   "name": "fzf",
+   "desc": "Pick from any list by typing",
+   "cat": "Search",
+   "risk": "Low",
+   "example": "ls ./logs | fzf",
+   "opts": [
+    [
+     "-m",
+     "Pick more than one",
+     "Low"
+    ],
+    [
+     "--preview",
+     "Show a preview",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "cat",
+   "desc": "Print a file",
+   "cat": "Files",
+   "risk": "Low",
+   "example": "cat ./README.md",
+   "opts": [
+    [
+     "-n",
+     "Show line numbers",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "bat",
+   "desc": "Print a file with colors",
+   "cat": "Files",
+   "risk": "Low",
+   "example": "bat ./src/main.py",
+   "opts": [
+    [
+     "-n",
+     "Only line numbers",
+     "Low"
+    ],
+    [
+     "-A",
+     "Show hidden characters",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "lsd",
+   "desc": "List a folder with icons",
+   "cat": "Files",
+   "risk": "Low",
+   "example": "lsd --tree ./src",
+   "opts": [
+    [
+     "--tree",
+     "Show as a tree",
+     "Low"
+    ],
+    [
+     "-l",
+     "Long listing",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "rsync",
+   "desc": "Copy only what changed",
+   "cat": "Files",
+   "risk": "Medium",
+   "example": "rsync -av ./backups/ server:/backups/",
+   "opts": [
+    [
+     "-a",
+     "Keep dates and permissions",
+     "Low"
+    ],
+    [
+     "-n",
+     "Dry run",
+     "Low"
+    ],
+    [
+     "--delete",
+     "Delete extra files at the target",
+     "High"
+    ]
+   ]
+  },
+  {
+   "name": "jq",
+   "desc": "Read and change JSON",
+   "cat": "Text",
+   "risk": "Low",
+   "example": "curl -s https://api.example.com | jq '.items'",
+   "opts": [
+    [
+     "-r",
+     "Plain text output",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "sed",
+   "desc": "Find and replace in text",
+   "cat": "Text",
+   "risk": "Medium",
+   "example": "sed 's/8000/8080/' ./config/nginx.conf",
+   "opts": [
+    [
+     "-n",
+     "Print only what you ask",
+     "Low"
+    ],
+    [
+     "-i",
+     "Change the file itself",
+     "High"
+    ]
+   ]
+  },
+  {
+   "name": "btop",
+   "desc": "Watch CPU, memory and processes",
+   "cat": "Processes",
+   "risk": "Low",
+   "example": "btop",
+   "opts": []
+  },
+  {
+   "name": "ssh",
+   "desc": "Open a shell on another computer",
+   "cat": "Networking",
+   "risk": "Medium",
+   "example": "ssh you@server",
+   "opts": [
+    [
+     "-p",
+     "Use another port",
+     "Low"
+    ],
+    [
+     "-i",
+     "Use this key file",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "name": "git",
+   "desc": "Track changes to files",
+   "cat": "System",
+   "risk": "Medium",
+   "example": "git status",
+   "opts": [
+    [
+     "status",
+     "Show what changed",
+     "Low"
+    ],
+    [
+     "push",
+     "Send commits",
+     "Medium"
+    ],
+    [
+     "reset --hard",
+     "Throw away changes",
+     "High"
+    ]
+   ]
+  },
+  {
+   "name": "tmux",
+   "desc": "Keep terminals running",
+   "cat": "System",
+   "risk": "Low",
+   "example": "tmux new -s work",
+   "opts": [
+    [
+     "new",
+     "Start a session",
+     "Low"
+    ],
+    [
+     "attach",
+     "Go back to one",
+     "Low"
+    ]
+   ]
+  }
+ ],
+ "PROJECTS": [
+  {
+   "name": "clean-old-logs",
+   "desc": "Delete app logs older than a week.",
+   "cmd": null,
+   "view": "guided",
+   "tags": [
+    "maintenance",
+    "logs"
+   ],
+   "when": "2 h ago"
+  },
+  {
+   "name": "nginx-errors",
+   "desc": "Top 20 nginx errors from today's journal.",
+   "cmd": "journalctl -u nginx --since today | grep -i error | sort | uniq -c | sort -rn | head -20",
+   "view": "canvas",
+   "tags": [
+    "logs"
+   ],
+   "when": "Today"
+  },
+  {
+   "name": "rotate-logs",
+   "desc": "Compress old logs.",
+   "cmd": "find ./logs -name '*.log' -mtime +1 -exec gzip {} \\;",
+   "view": "script",
+   "tags": [
+    "maintenance",
+    "daily"
+   ],
+   "when": "Today"
+  },
+  {
+   "name": "deploy-web",
+   "desc": "Pull the latest code and restart nginx.",
+   "cmd": "git pull --ff-only && sudo systemctl restart nginx",
+   "view": "script",
+   "tags": [
+    "deploy"
+   ],
+   "when": "Yesterday"
+  },
+  {
+   "name": "backup-projects",
+   "desc": "Nightly tarball of ~/projects.",
+   "cmd": "tar -czf backup.tar.gz ~/projects",
+   "view": "script",
+   "tags": [
+    "daily"
+   ],
+   "when": "Yesterday"
+  },
+  {
+   "name": "lan-check",
+   "desc": "Ping the router and list open ports.",
+   "cmd": "ping -c 4 192.168.1.1 && ss -tuln",
+   "view": "script",
+   "tags": [
+    "network"
+   ],
+   "when": "Mon"
+  }
+ ],
+ "BOOKMARKS": [
+  {
+   "name": "Restore home backup",
+   "tpl": "tar -xzf {archive} -C {target}",
+   "fields": [
+    [
+     "archive",
+     "a .tar.gz file",
+     "backup-2026-12-24.tar.gz"
+    ],
+    [
+     "target",
+     "folder — try “/”",
+     "~/restore"
+    ]
+   ],
+   "uses": "Used 4×"
+  },
+  {
+   "name": "Disk usage report",
+   "tpl": "du -sh {folder}/* | sort -h | tail -{count}",
+   "fields": [
+    [
+     "folder",
+     "folder to measure",
+     "~/projects"
+    ],
+    [
+     "count",
+     "how many to show",
+     "10"
+    ]
+   ],
+   "uses": "Used 12×"
+  },
+  {
+   "name": "API health check",
+   "tpl": "curl -fsS -H 'Authorization: {token}' {url}/health",
+   "fields": [
+    [
+     "token",
+     "kept secret in history",
+     "••••••"
+    ],
+    [
+     "url",
+     "server address",
+     "https://api.example.com"
+    ]
+   ],
+   "uses": "Used 31×"
+  },
+  {
+   "name": "Ping a host",
+   "tpl": "ping -c {count} {host}",
+   "fields": [
+    [
+     "count",
+     "number of pings",
+     "4"
+    ],
+    [
+     "host",
+     "name or IP",
+     "192.168.1.1"
+    ]
+   ],
+   "uses": "Used 7×"
+  }
+ ],
+ "TAGS": [
+  "maintenance",
+  "logs",
+  "deploy",
+  "network",
+  "daily"
+ ],
+ "FS": {
+  "logs": {
+   "dir": 1,
+   "age": 0,
+   "kids": {
+    "app.log": {
+     "size": "2.1 MB",
+     "age": 0,
+     "body": "2026-12-26 09:12:04 INFO  server started on :8080\n2026-12-26 09:12:09 INFO  connected to postgres\n2026-12-26 09:14:31 WARN  slow query (1.8 s)\n2026-12-26 09:15:02 ERROR upstream timed out"
+    },
+    "app-2026-12-02.log": {
+     "size": "18.4 MB",
+     "age": 24,
+     "body": "2026-12-02 00:00:01 INFO  log opened\n2026-12-02 00:03:12 INFO  GET /health 200\n2026-12-02 00:03:40 WARN  retrying mail queue"
+    },
+    "app-2026-12-09.log": {
+     "size": "21.0 MB",
+     "age": 17,
+     "body": "2026-12-09 00:00:01 INFO  log opened\n2026-12-09 04:11:55 ERROR payment webhook failed\n2026-12-09 04:12:10 INFO  webhook retried, 200"
+    },
+    "worker-2026-12-11.log": {
+     "size": "8.7 MB",
+     "age": 15,
+     "body": "2026-12-11 00:00:02 INFO  worker 3 ready\n2026-12-11 02:30:00 INFO  nightly job done in 41 s"
+    },
+    "worker.log": {
+     "size": "640 KB",
+     "age": 1,
+     "body": "2026-12-25 23:58:12 INFO  queue empty"
+    },
+    "archive": {
+     "dir": 1,
+     "age": 40,
+     "kids": {
+      "app-2026-10.log.gz": {
+       "size": "4.2 MB",
+       "age": 56,
+       "body": "(compressed file)"
+      }
+     }
+    }
+   }
+  },
+  "src": {
+   "dir": 1,
+   "age": 2,
+   "kids": {
+    "main.py": {
+     "size": "3 KB",
+     "age": 2,
+     "body": "from app import create_app\n\napp = create_app()\n\nif __name__ == \"__main__\":\n    app.run(port=8080)"
+    },
+    "queue.py": {
+     "size": "5 KB",
+     "age": 6,
+     "body": "import json\n\ndef push(job):\n    # keep the payload small\n    return json.dumps(job)"
+    }
+   }
+  },
+  "config": {
+   "dir": 1,
+   "age": 12,
+   "kids": {
+    "nginx.conf": {
+     "size": "2 KB",
+     "age": 12,
+     "body": "server {\n    listen 80;\n    server_name example.com;\n    location / {\n        proxy_pass http://127.0.0.1:8080;\n    }\n}"
+    },
+    ".env.example": {
+     "size": "1 KB",
+     "age": 30,
+     "body": "DB_HOST=localhost\nDB_PASSWORD=change-me"
+    }
+   }
+  },
+  "backups": {
+   "dir": 1,
+   "age": 2,
+   "kids": {
+    "backup-2026-12-24.tar.gz": {
+     "size": "412 MB",
+     "age": 2,
+     "body": "(compressed archive)"
+    }
+   }
+  },
+  "deploy.sh": {
+   "size": "1 KB",
+   "age": 3,
+   "body": "#!/usr/bin/env bash\nset -euo pipefail\n\ngit pull --ff-only\nsudo systemctl restart nginx"
+  },
+  "README.md": {
+   "size": "4 KB",
+   "age": 20,
+   "body": "# Example app\n\nRun `./deploy.sh` to update the server."
+  }
+ },
+ "PROCS": [
+  {
+   "pid": 4821,
+   "name": "node",
+   "cmd": "node build/watch.js",
+   "cpu": 87.2,
+   "mem": 612,
+   "user": "you"
+  },
+  {
+   "pid": 2210,
+   "name": "postgres",
+   "cmd": "postgres: writer",
+   "cpu": 4.1,
+   "mem": 188,
+   "user": "postgres"
+  },
+  {
+   "pid": 1904,
+   "name": "nginx",
+   "cmd": "nginx: worker process",
+   "cpu": 1.3,
+   "mem": 24,
+   "user": "nginx"
+  },
+  {
+   "pid": 5533,
+   "name": "python3",
+   "cmd": "python3 src/main.py",
+   "cpu": 12.6,
+   "mem": 240,
+   "user": "you"
+  },
+  {
+   "pid": 3107,
+   "name": "gnome-shell",
+   "cmd": "/usr/bin/gnome-shell",
+   "cpu": 6.8,
+   "mem": 402,
+   "user": "you"
+  },
+  {
+   "pid": 1,
+   "name": "systemd",
+   "cmd": "/usr/lib/systemd/systemd",
+   "cpu": 0.1,
+   "mem": 14,
+   "user": "root"
+  },
+  {
+   "pid": 6120,
+   "name": "java",
+   "cmd": "java -jar worker.jar",
+   "cpu": 3.9,
+   "mem": 356,
+   "user": "you"
+  },
+  {
+   "pid": 880,
+   "name": "sshd",
+   "cmd": "sshd: /usr/sbin/sshd -D",
+   "cpu": 0,
+   "mem": 9,
+   "user": "root"
+  }
+ ],
+ "GIT_FILES": [
+  {
+   "path": "src/main.py",
+   "st": "M",
+   "staged": true,
+   "diff": [
+    " app = create_app()",
+    "-app.run(port=8000)",
+    "+app.run(port=8080)"
+   ]
+  },
+  {
+   "path": "config/nginx.conf",
+   "st": "M",
+   "staged": false,
+   "diff": [
+    " location / {",
+    "-    proxy_pass http://127.0.0.1:8000;",
+    "+    proxy_pass http://127.0.0.1:8080;",
+    " }"
+   ]
+  },
+  {
+   "path": "src/queue.py",
+   "st": "M",
+   "staged": false,
+   "diff": [
+    " def push(job):",
+    "+    # keep the payload small",
+    "     return json.dumps(job)"
+   ]
+  },
+  {
+   "path": "deploy.sh",
+   "st": "A",
+   "staged": false,
+   "diff": [
+    "+#!/usr/bin/env bash",
+    "+set -euo pipefail",
+    "+git pull --ff-only"
+   ]
+  }
+ ],
+ "DEFAULT_G": {
+  "path": "./logs",
+  "kind": "f",
+  "name": "*.log",
+  "cmp": "+",
+  "days": "7",
+  "action": "delete"
+ }
+}

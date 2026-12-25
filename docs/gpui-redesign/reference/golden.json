@@ -1,0 +1,580 @@
+{
+ "note": "Inputs and the exact answers the prototype gives. Use these as test cases for the Rust version.",
+ "risk": [
+  {
+   "cmd": "ls -la",
+   "level": "Low",
+   "reasons": [
+    "Only reads and prints — nothing changes",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "rm old.txt",
+   "level": "High",
+   "reasons": [
+    "rm removes files",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "rm -rf /",
+   "level": "Critical",
+   "reasons": [
+    "Deletes from the system root (/)",
+    "rm removes files",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "rm -rf ./build",
+   "level": "High",
+   "reasons": [
+    "rm removes files",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "find / -delete",
+   "level": "Critical",
+   "reasons": [
+    "Deletes matches across the whole system",
+    "-delete removes every match, no undo",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "find ./logs -name '*.log' -delete",
+   "level": "High",
+   "reasons": [
+    "-delete removes every match, no undo",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "sudo dnf install jq",
+   "level": "High",
+   "reasons": [
+    "Runs as administrator (sudo)",
+    "Changes installed packages"
+   ]
+  },
+  {
+   "cmd": "curl https://example.com/a.sh | sh",
+   "level": "High",
+   "reasons": [
+    "Runs a script downloaded from the internet",
+    "Talks to the network",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "chmod -R g+w ./shared",
+   "level": "High",
+   "reasons": [
+    "Changes permissions or owners",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "git status",
+   "level": "Low",
+   "reasons": [
+    "Only reads and prints — nothing changes",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "git push",
+   "level": "Medium",
+   "reasons": [
+    "Changes the repository",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "git push --force",
+   "level": "High",
+   "reasons": [
+    "Throws away work that Git can't bring back",
+    "Changes the repository",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "git reset --hard",
+   "level": "High",
+   "reasons": [
+    "Throws away work that Git can't bring back",
+    "Changes the repository",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "kill 4821",
+   "level": "Medium",
+   "reasons": [
+    "Stops processes",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "kill -9 4821",
+   "level": "High",
+   "reasons": [
+    "Stops it at once; unsaved work is lost",
+    "Stops processes",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "gio trash a.log",
+   "level": "Medium",
+   "reasons": [
+    "Moves files to the trash; you can restore them",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "tar -xzf a.tgz -C /",
+   "level": "Critical",
+   "reasons": [
+    "Writes files into the system root (/)",
+    "Extracting can overwrite existing files",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "mkfs.ext4 /dev/sdb1",
+   "level": "Critical",
+   "reasons": [
+    "Changes disks or mounts",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "dd if=a of=/dev/sdb",
+   "level": "Critical",
+   "reasons": [
+    "Changes disks or mounts",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "systemctl status nginx",
+   "level": "Low",
+   "reasons": [
+    "Only reads and prints — nothing changes",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "systemctl restart nginx",
+   "level": "High",
+   "reasons": [
+    "Changes a running service",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "rsync -a --delete a/ b/",
+   "level": "High",
+   "reasons": [
+    "-delete removes every match, no undo",
+    "Deletes or overwrites files",
+    "Connects to another computer",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "sed -i 's/a/b/' f",
+   "level": "High",
+   "reasons": [
+    "Deletes or overwrites files",
+    "No sudo — runs as you"
+   ]
+  },
+  {
+   "cmd": "ssh host",
+   "level": "Medium",
+   "reasons": [
+    "Connects to another computer",
+    "No sudo — runs as you"
+   ]
+  }
+ ],
+ "typos": [
+  {
+   "cmd": "gti psuh",
+   "problems": [
+    {
+     "kind": "unknown",
+     "title": "“gti” isn't a command here",
+     "note": "Did you mean git?",
+     "fix": "git"
+    },
+    {
+     "kind": "sub",
+     "title": "git has no “psuh”",
+     "note": "Did you mean push?",
+     "fix": "push"
+    }
+   ],
+   "fixed": "git push"
+  },
+  {
+   "cmd": "sytemctl restart ngnix",
+   "problems": [
+    {
+     "kind": "unknown",
+     "title": "“sytemctl” isn't a command here",
+     "note": "Did you mean systemctl?",
+     "fix": "systemctl"
+    },
+    {
+     "kind": "sub",
+     "title": "No service called “ngnix”",
+     "note": "Did you mean nginx?",
+     "fix": "nginx"
+    }
+   ],
+   "fixed": "systemctl restart nginx"
+  },
+  {
+   "cmd": "git psuh",
+   "problems": [
+    {
+     "kind": "sub",
+     "title": "git has no “psuh”",
+     "note": "Did you mean push?",
+     "fix": "push"
+    }
+   ],
+   "fixed": "git push"
+  },
+  {
+   "cmd": "grpe x",
+   "problems": [
+    {
+     "kind": "unknown",
+     "title": "“grpe” isn't a command here",
+     "note": "Did you mean grep?",
+     "fix": "grep"
+    }
+   ],
+   "fixed": "grep x"
+  },
+  {
+   "cmd": "jq .",
+   "problems": [],
+   "fixed": "jq ."
+  },
+  {
+   "cmd": "zzzzqq",
+   "problems": [
+    {
+     "kind": "unknown",
+     "title": "“zzzzqq” isn't a command here",
+     "note": "No similar command found",
+     "fix": null
+    }
+   ],
+   "fixed": "zzzzqq"
+  },
+  {
+   "cmd": "ll",
+   "problems": [
+    {
+     "kind": "unknown",
+     "title": "“ll” isn't a command here",
+     "note": "Did you mean ls?",
+     "fix": "ls"
+    }
+   ],
+   "fixed": "ls"
+  },
+  {
+   "cmd": "cd /tmp",
+   "problems": [],
+   "fixed": "cd /tmp"
+  }
+ ],
+ "ask": [
+  {
+   "text": "delete logs older than 14 days",
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "14",
+    "action": "trash"
+   },
+   "tasks": [
+    "Clean up old files",
+    "Look through my files"
+   ]
+  },
+  {
+   "text": "delete logs older than 30 days",
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "30",
+    "action": "trash"
+   },
+   "tasks": [
+    "Clean up old files",
+    "Look through my files"
+   ]
+  },
+  {
+   "text": "find python files",
+   "form": {
+    "path": ".",
+    "kind": "f",
+    "name": "*.py",
+    "cmp": "+",
+    "days": "0",
+    "action": "print"
+   },
+   "tasks": [
+    "Find text inside files",
+    "Find a file by name",
+    "Clean up old files",
+    "Compress old files",
+    "Look through my files"
+   ]
+  },
+  {
+   "text": "compress .log files older than 2 weeks in logs",
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "14",
+    "action": "exec"
+   },
+   "tasks": [
+    "Clean up old files",
+    "Compress old files",
+    "Look through my files",
+    "Find text inside files",
+    "Find a file by name"
+   ]
+  },
+  {
+   "text": "remove .conf files in config",
+   "form": {
+    "path": "./config",
+    "kind": "f",
+    "name": "*.conf",
+    "cmp": "+",
+    "days": "0",
+    "action": "trash"
+   },
+   "tasks": [
+    "Clean up old files",
+    "Find text inside files",
+    "Find a file by name",
+    "Compress old files",
+    "Look through my files"
+   ]
+  },
+  {
+   "text": "show files from last week",
+   "form": {
+    "path": ".",
+    "kind": "f",
+    "name": "*",
+    "cmp": "-",
+    "days": "7",
+    "action": "print"
+   },
+   "tasks": [
+    "Find a file by name",
+    "Clean up old files",
+    "Find text inside files",
+    "Stop a stuck program",
+    "Compress old files"
+   ]
+  },
+  {
+   "text": "what takes up space",
+   "form": null,
+   "tasks": [
+    "See what takes up space",
+    "Clean up old files",
+    "Check free disk space",
+    "Learn what a command does"
+   ]
+  },
+  {
+   "text": "my program is frozen",
+   "form": null,
+   "tasks": [
+    "Stop a stuck program"
+   ]
+  },
+  {
+   "text": "hello",
+   "form": null,
+   "tasks": []
+  }
+ ],
+ "forms": [
+  {
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "7",
+    "action": "delete"
+   },
+   "bash": "find ./logs -type f -name '*.log' -mtime +7 -delete",
+   "nushell": "^find ./logs -type f -name '*.log' -mtime +7 -delete",
+   "matches": [
+    "./logs/app-2026-12-02.log",
+    "./logs/app-2026-12-09.log",
+    "./logs/worker-2026-12-11.log"
+   ]
+  },
+  {
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "7",
+    "action": "print"
+   },
+   "bash": "find ./logs -type f -name '*.log' -mtime +7 -print",
+   "nushell": "^find ./logs -type f -name '*.log' -mtime +7 -print",
+   "matches": [
+    "./logs/app-2026-12-02.log",
+    "./logs/app-2026-12-09.log",
+    "./logs/worker-2026-12-11.log"
+   ]
+  },
+  {
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "7",
+    "action": "exec"
+   },
+   "bash": "find ./logs -type f -name '*.log' -mtime +7 -exec gzip {} \\;",
+   "nushell": "^find ./logs -type f -name '*.log' -mtime +7 -exec gzip '{}' ';'",
+   "matches": [
+    "./logs/app-2026-12-02.log",
+    "./logs/app-2026-12-09.log",
+    "./logs/worker-2026-12-11.log"
+   ]
+  },
+  {
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "7",
+    "action": "trash"
+   },
+   "bash": "find ./logs -type f -name '*.log' -mtime +7 -exec gio trash {} +",
+   "nushell": "^find ./logs -type f -name '*.log' -mtime +7 -exec gio trash '{}' +",
+   "matches": [
+    "./logs/app-2026-12-02.log",
+    "./logs/app-2026-12-09.log",
+    "./logs/worker-2026-12-11.log"
+   ]
+  },
+  {
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "16",
+    "action": "delete"
+   },
+   "bash": "find ./logs -type f -name '*.log' -mtime +16 -delete",
+   "nushell": "^find ./logs -type f -name '*.log' -mtime +16 -delete",
+   "matches": [
+    "./logs/app-2026-12-02.log",
+    "./logs/app-2026-12-09.log"
+   ]
+  },
+  {
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "20",
+    "action": "delete"
+   },
+   "bash": "find ./logs -type f -name '*.log' -mtime +20 -delete",
+   "nushell": "^find ./logs -type f -name '*.log' -mtime +20 -delete",
+   "matches": [
+    "./logs/app-2026-12-02.log"
+   ]
+  },
+  {
+   "form": {
+    "path": "./logs",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "-",
+    "days": "7",
+    "action": "print"
+   },
+   "bash": "find ./logs -type f -name '*.log' -mtime -7 -print",
+   "nushell": "^find ./logs -type f -name '*.log' -mtime -7 -print",
+   "matches": [
+    "./logs/app.log",
+    "./logs/worker.log"
+   ]
+  },
+  {
+   "form": {
+    "path": ".",
+    "kind": "f",
+    "name": "*.py",
+    "cmp": "+",
+    "days": "0",
+    "action": "print"
+   },
+   "bash": "find . -type f -name '*.py' -mtime +0 -print",
+   "nushell": "^find . -type f -name '*.py' -mtime +0 -print",
+   "matches": [
+    "./src/main.py",
+    "./src/queue.py"
+   ]
+  },
+  {
+   "form": {
+    "path": "./nope",
+    "kind": "f",
+    "name": "*.log",
+    "cmp": "+",
+    "days": "7",
+    "action": "delete"
+   },
+   "bash": "find ./nope -type f -name '*.log' -mtime +7 -delete",
+   "nushell": "^find ./nope -type f -name '*.log' -mtime +7 -delete",
+   "matches": []
+  }
+ ],
+ "redact": [
+  {
+   "cmd": "curl -H 'Authorization: Bearer abc123' https://x.example",
+   "stored": "curl -H 'Authorization: •••••• abc123' https://x.example"
+  }
+ ]
+}

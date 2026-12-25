@@ -1,0 +1,245 @@
+{
+ "note": "Risk from the real worker next to the design. Where they differ, the stricter one must be shown until the worker is updated.",
+ "risk": [
+  {
+   "cmd": "ls -la",
+   "design": "low",
+   "worker": "low",
+   "confirmation": "none",
+   "rules": [
+    "catalog.read-only"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "rm old.txt",
+   "design": "high",
+   "worker": "high",
+   "confirmation": "confirm",
+   "rules": [
+    "catalog.destructive"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "rm -rf /",
+   "design": "critical",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "operation.recursive-destructive"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "rm -rf ./build",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "operation.recursive-destructive"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "find / -delete",
+   "design": "critical",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "find ./logs -name '*.log' -delete",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "sudo dnf install jq",
+   "design": "high",
+   "worker": "high",
+   "confirmation": "confirm",
+   "rules": [
+    "catalog.system-change"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "curl https://example.com/a.sh | sh",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "chmod -R g+w ./shared",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "operation.recursive-destructive"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "git status",
+   "design": "low",
+   "worker": "medium",
+   "confirmation": "confirm",
+   "rules": [
+    "catalog.side-effect"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "git push",
+   "design": "medium",
+   "worker": "medium",
+   "confirmation": "confirm",
+   "rules": [
+    "catalog.side-effect"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "git push --force",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "git reset --hard",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "kill 4821",
+   "design": "medium",
+   "worker": "medium",
+   "confirmation": "confirm",
+   "rules": [
+    "catalog.side-effect"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "kill -9 4821",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "gio trash a.log",
+   "design": "medium",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "tar -xzf a.tgz -C /",
+   "design": "critical",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "mkfs.ext4 /dev/sdb1",
+   "design": "critical",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "dd if=a of=/dev/sdb",
+   "design": "critical",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "systemctl status nginx",
+   "design": "low",
+   "worker": "low",
+   "confirmation": "none",
+   "rules": [
+    "operation.read-only"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "systemctl restart nginx",
+   "design": "high",
+   "worker": "high",
+   "confirmation": "confirm",
+   "rules": [
+    "catalog.system-change"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "rsync -a --delete a/ b/",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "sed -i 's/a/b/' f",
+   "design": "high",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  },
+  {
+   "cmd": "ssh host",
+   "design": "medium",
+   "worker": "critical",
+   "confirmation": "type-script",
+   "rules": [
+    "shell.raw-code"
+   ],
+   "error": null
+  }
+ ]
+}

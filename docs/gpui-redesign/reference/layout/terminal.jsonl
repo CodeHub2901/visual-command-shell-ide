@@ -1,0 +1,182 @@
+{"el":"div","box":[0,0,1440,900],"bg":"rgb(18, 18, 20)"}
+{"el":"button","box":[10,6,32,32],"name":"Toggle sidebar","radius":"8px"}
+{"el":"svg","box":[18,14,16,16],"color":"rgb(182, 182, 192)","path":"M4 6.500a1.500 1.500 0 0 1 1.500-1.500h13a1.500 1.500 0 0 1 1.500 1.500v11a1.500 1.500 0 0 1-1.500 1.500h-13a1.500 1.500 0 0 1-1.500-1.500zM9 5v14"}
+{"el":"div","box":[55,6,200,32],"bg":"rgb(44, 44, 50)","radius":"8px","shadow":"rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.35) 0px 1px 3px 0px"}
+{"el":"button","box":[55,6,172,32],"radius":"8px","pad":"0px 4px 0px 10px"}
+{"el":"svg","box":[65,14,16,16],"color":"rgb(169, 193, 255)","path":"M4 5h16v14H4zM8 10l3 2-3 3M13 15h3"}
+{"el":"span","box":[89,14,30.4,16],"text":"Bash","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[227,10,24,24],"name":"Close Bash","radius":"7px"}
+{"el":"svg","box":[232,15,14,14],"color":"rgb(182, 182, 192)","path":"M7 7l10 10M17 7L7 17"}
+{"el":"button","box":[260,6,172,32],"radius":"8px","pad":"0px 4px 0px 10px"}
+{"el":"svg","box":[270,14,16,16],"color":"rgb(255, 158, 100)","path":"M5 7l4 5-4 5M12 17h7"}
+{"el":"span","box":[294,14,108.2,16],"text":"clean-old-logs.sh","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[432,10,24,24],"name":"Close clean-old-logs.sh","radius":"7px","opacity":"0"}
+{"el":"svg","box":[437,15,14,14],"color":"rgb(182, 182, 192)","path":"M7 7l10 10M17 7L7 17"}
+{"el":"span","box":[462,14,1,16],"bg":"rgb(43, 43, 49)"}
+{"el":"button","box":[465,6,172,32],"radius":"8px","pad":"0px 4px 0px 10px"}
+{"el":"svg","box":[475,14,16,16],"color":"rgb(182, 182, 192)","path":"M4 5h16v14H4zM8 10l3 2-3 3M13 15h3"}
+{"el":"span","box":[499,14,76.2,16],"text":"nginx-errors","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[637,10,24,24],"name":"Close nginx-errors","radius":"7px","opacity":"0"}
+{"el":"svg","box":[642,15,14,14],"color":"rgb(182, 182, 192)","path":"M7 7l10 10M17 7L7 17"}
+{"el":"button","box":[675,8,28,28],"name":"New tab","bg":"rgb(44, 44, 50)","radius":"999px","shadow":"rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.35) 0px 1px 3px 0px"}
+{"el":"svg","box":[682,15,14,14],"color":"rgb(182, 182, 192)","path":"M12 6v12M6 12h12"}
+{"el":"button","box":[1328,6,32,32],"name":"Minimize","radius":"8px"}
+{"el":"svg","box":[1336,14,16,16],"color":"rgb(182, 182, 192)","path":"M6 12.500h12"}
+{"el":"button","box":[1364,6,32,32],"name":"Maximize","radius":"8px"}
+{"el":"svg","box":[1372,14,16,16],"color":"rgb(182, 182, 192)","path":"M6.500 6.500h11v11h-11z"}
+{"el":"button","box":[1400,6,32,32],"name":"Close window","radius":"8px"}
+{"el":"svg","box":[1408,14,16,16],"color":"rgb(182, 182, 192)","path":"M6.500 6.500l11 11M17.500 6.500l-11 11"}
+{"el":"button","box":[10,50,32,32],"name":"Back","radius":"8px"}
+{"el":"svg","box":[18,58,16,16],"color":"rgb(182, 182, 192)","path":"M19 12H5M11 6l-6 6 6 6"}
+{"el":"button","box":[44,50,32,32],"name":"Forward","radius":"8px","opacity":"0.4"}
+{"el":"svg","box":[52,58,16,16],"color":"rgb(182, 182, 192)","path":"M5 12h14M13 6l6 6-6 6"}
+{"el":"button","box":[84,48,1308,36],"name":"Open command bar","bg":"rgb(20, 20, 22)","border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 12px 0px 14px"}
+{"el":"svg","box":[99,58,16,16],"color":"rgb(182, 182, 192)","path":"M4 5h16v14H4zM8 10l3 2-3 3M13 15h3"}
+{"el":"span","box":[123,58,23.7,16],"text":"Run","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"svg","box":[154.7,60,12,12],"color":"rgb(152, 152, 162)","path":"M9 6l6 6-6 6"}
+{"el":"span","box":[174.7,58,52.7,16],"text":"Terminal","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"svg","box":[235.5,60,12,12],"color":"rgb(152, 152, 162)","path":"M9 6l6 6-6 6"}
+{"el":"span","box":[255.5,58,31.1,16],"text":"Bash","font":"13px/normal 600 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[1320,58.5,35,15],"text":"Ctrl+L","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"svg","box":[1363,58,16,16],"color":"rgb(182, 182, 192)","path":"M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"}
+{"el":"button","box":[1400,50,32,32],"name":"Keyboard shortcuts","radius":"8px"}
+{"el":"svg","box":[1408,58,16,16],"color":"rgb(182, 182, 192)","path":"M4 7h16v10H4zM8 10.500h.01M12 10.500h.01M16 10.500h.01M8.500 14h7"}
+{"el":"button","box":[10,94,202,28],"name":"Home","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,100,16,16],"color":"rgb(169, 193, 255)","path":"M4 11l8-7 8 7v9h-5v-6H9v6H4z"}
+{"el":"span","box":[46,100,36.4,16],"text":"Home","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[20,130,50.5,15],"text":"Discover","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,149,202,28],"name":"Catalog","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,155,16,16],"color":"rgb(169, 193, 255)","path":"M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"}
+{"el":"span","box":[46,155,47.3,16],"text":"Catalog","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[188.8,156,13.2,14],"text":"25","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,177,202,28],"name":"Manuals","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,183,16,16],"color":"rgb(169, 193, 255)","path":"M5 4h10l4 4v12H5zM9 10h6M9 14h6"}
+{"el":"span","box":[46,183,51.7,16],"text":"Manuals","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[20,213,28.6,15],"text":"Build","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,232,202,28],"name":"Flow","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,238,16,16],"color":"rgb(169, 193, 255)","path":"M4 6h7M4 12h16M4 18h11M11 4.500v3M17 9.500l3 2.500-3 2.500M15 16.500v3"}
+{"el":"span","box":[46,238,29,16],"text":"Flow","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,260,202,28],"name":"Guided","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,266,16,16],"color":"rgb(169, 193, 255)","path":"M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M8 15v4"}
+{"el":"span","box":[46,266,44,16],"text":"Guided","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,288,202,28],"name":"Script","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,294,16,16],"color":"rgb(169, 193, 255)","path":"M5 7l4 5-4 5M12 17h7"}
+{"el":"span","box":[46,294,36.2,16],"text":"Script","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[20,324,88.1,15],"text":"Review and run","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,343,202,28],"name":"Review","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,349,16,16],"color":"rgb(169, 193, 255)","path":"M12 4l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V7zM9 12l2 2 4-4"}
+{"el":"span","box":[46,349,44,16],"text":"Review","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,371,202,28],"name":"Terminal","bg":"rgb(44, 44, 50)","radius":"8px","shadow":"rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.35) 0px 1px 3px 0px","pad":"0px 10px"}
+{"el":"svg","box":[20,377,16,16],"color":"rgb(169, 193, 255)","path":"M4 5h16v14H4zM8 10l3 2-3 3M13 15h3"}
+{"el":"span","box":[46,377,53.6,16],"text":"Terminal","font":"13px/normal 500 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,399,202,28],"name":"History","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,405,16,16],"color":"rgb(169, 193, 255)","path":"M12 7v5l3 2M4 12a8 8 0 1 0 3-6.2M4 4v4h4"}
+{"el":"span","box":[46,405,44,16],"text":"History","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[194.9,406,7.1,14],"text":"4","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,435,40.4,15],"text":"Library","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,454,202,28],"name":"Projects","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,460,16,16],"color":"rgb(169, 193, 255)","path":"M4 6h6l2 2h8v11H4z"}
+{"el":"span","box":[46,460,49.9,16],"text":"Projects","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.2,461,6.8,14],"text":"6","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,482,202,28],"name":"Bookmarks","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,488,16,16],"color":"rgb(169, 193, 255)","path":"M7 4h10v16l-5-4-5 4z"}
+{"el":"span","box":[46,488,69,16],"text":"Bookmarks","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[194.9,489,7.1,14],"text":"4","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,518,30.9,15],"text":"Tools","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,537,202,28],"name":"Files","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,543,16,16],"color":"rgb(169, 193, 255)","path":"M4 6h6l2 2h8v11H4zM8 13h8"}
+{"el":"span","box":[46,543,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,565,202,28],"name":"Processes","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,571,16,16],"color":"rgb(169, 193, 255)","path":"M4 13h4l2-6 4 11 2-5h4"}
+{"el":"span","box":[46,571,64,16],"text":"Processes","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,593,202,28],"name":"Git","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,599,16,16],"color":"rgb(169, 193, 255)","path":"M7 8.5v7M7 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM7 19.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500c0 3-4 3-8 5"}
+{"el":"span","box":[46,599,17.1,16],"text":"Git","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[194.9,600,7.1,14],"text":"4","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,629,35,15],"text":"Assist","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,648,202,28],"name":"AI assistant","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,654,16,16],"color":"rgb(169, 193, 255)","path":"M12 4l1.8 5.2L19 11l-5.2 1.8L12 18l-1.8-5.2L5 11l5.2-1.8zM19 17v3M17.5 18.5h3"}
+{"el":"span","box":[46,654,70.7,16],"text":"AI assistant","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[150.6,655,51.4,14],"text":"Proposals","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,684,27.7,15],"text":"Tags","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,703,202,28],"name":"maintenance","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,709,16,16],"color":"rgb(255, 171, 122)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,709,78.9,16],"text":"maintenance","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.3,710,6.7,14],"text":"2","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,731,202,28],"name":"logs","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,737,16,16],"color":"rgb(127, 199, 255)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,737,25.8,16],"text":"logs","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.3,738,6.7,14],"text":"2","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,759,202,28],"name":"deploy","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,765,16,16],"color":"rgb(199, 160, 255)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,765,41.5,16],"text":"deploy","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[197.5,766,4.5,14],"text":"1","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,787,202,28],"name":"network","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,793,16,16],"color":"rgb(255, 159, 191)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,793,50.1,16],"text":"network","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[197.5,794,4.5,14],"text":"1","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,815,202,28],"name":"daily","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,821,16,16],"color":"rgb(159, 217, 138)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,821,28.9,16],"text":"daily","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.3,822,6.7,14],"text":"2","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[10,851,202,1],"bg":"rgb(43, 43, 49)"}
+{"el":"button","box":[10,860,202,32],"name":"Settings","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,868,16,16],"color":"rgb(236, 236, 241)","path":"M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"}
+{"el":"span","box":[46,868,50.1,16],"text":"Settings","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"main","box":[232,92,1200,802],"bg":"rgb(29, 29, 33)","border":"1px rgb(43, 43, 49)","radius":"12px"}
+{"el":"div","box":[233,93,1198,770],"bg":"rgb(29, 29, 33)"}
+{"el":"div","box":[233,93,1198,49],"border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"0px 12px 0px 16px"}
+{"el":"span","box":[249,108.5,58.7,17],"text":"Terminal","font":"14px/normal 600 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[315.7,109.5,39.3,15],"text":"2 open","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[882.3,101,153.8,32],"text":"Search history","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)","radius":"8px","pad":"0px 12px"}
+{"el":"span","box":[991.1,110,33,14],"text":"Ctrl+R","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[1044.1,99,142,36],"name":"Pane layout","bg":"rgb(20, 20, 22)","border":"1px rgb(43, 43, 49)","radius":"10px","pad":"3px"}
+{"el":"button","box":[1048.1,103,32,28],"name":"Single","bg":"rgb(44, 44, 50)","radius":"7px","pad":"1px 6px"}
+{"el":"svg","box":[1056.1,109,16,16],"color":"rgb(236, 236, 241)","path":"M4 5h16v14H4z"}
+{"el":"button","box":[1082.1,103,32,28],"name":"Side by side","radius":"7px","pad":"1px 6px"}
+{"el":"svg","box":[1090.1,109,16,16],"color":"rgb(182, 182, 192)","path":"M4 5h16v14H4zM12 5v14"}
+{"el":"button","box":[1116.1,103,32,28],"name":"Stacked","radius":"7px","pad":"1px 6px"}
+{"el":"svg","box":[1124.1,109,16,16],"color":"rgb(182, 182, 192)","path":"M4 5h16v14H4zM4 12h16"}
+{"el":"button","box":[1150.1,103,32,28],"name":"Four panes","radius":"7px","pad":"1px 6px"}
+{"el":"svg","box":[1158.1,109,16,16],"color":"rgb(182, 182, 192)","path":"M4 5h16v14H4zM12 5v14M4 12h16"}
+{"el":"button","box":[1194.1,101,92,32],"text":"Layouts","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)","bg":"rgb(44, 44, 50)","border":"1px rgb(43, 43, 49)","radius":"8px","pad":"0px 10px 0px 12px"}
+{"el":"svg","box":[1261.1,110,14,14],"color":"rgb(236, 236, 241)","path":"M7 10l5 5 5-5"}
+{"el":"button","box":[1294.1,101,124.9,32],"text":"New terminal","font":"13px/normal 600 Inter","color":"rgb(255, 255, 255)","bg":"rgb(58, 107, 236)","radius":"8px","pad":"0px 10px 0px 12px"}
+{"el":"svg","box":[1395,110,14,14],"color":"rgb(255, 255, 255)","path":"M7 10l5 5 5-5"}
+{"el":"nav","box":[233,142,208,721],"name":"Sessions","bg":"rgb(24, 24, 27)","border":[0,"1px rgb(43, 43, 49)",0,0],"pad":"12px 8px"}
+{"el":"div","box":[241,154,191,19],"text":"Sessions","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)","pad":"0px 8px 4px"}
+{"el":"button","box":[241,177,191,49],"bg":"rgb(42, 46, 58)","radius":"8px","shadow":"rgb(61, 68, 88) 0px 0px 0px 1px inset","pad":"8px"}
+{"el":"span","box":[249,197.5,8,8],"bg":"rgb(152, 152, 162)","radius":"999px"}
+{"el":"span","box":[267,185,31.1,16],"text":"Bash","font":"13px/normal 600 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[267,203,55.1,15],"text":"~/srv/app","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[241,230,191,49],"radius":"8px","pad":"8px"}
+{"el":"span","box":[249,250.5,8,8],"bg":"rgb(143, 176, 255)","radius":"999px"}
+{"el":"span","box":[267,238,78.7,16],"text":"nginx-errors","font":"13px/normal 600 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[267,256,43.2,15],"text":"running","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[241,777,191,74],"text":"Low-risk commands run as you type them. Anything riskier opens in first.","font":"12px/18px 400 Inter","color":"rgb(182, 182, 192)","bg":"rgba(58, 107, 236, 0.16)","radius":"8px","pad":"10px 12px"}
+{"el":"b","box":[343,824,42.3,15],"text":"Review","font":"12px/18px 700 Inter","color":"rgb(182, 182, 192)"}
+{"el":"section","box":[449,150,974,705],"name":"Bash","border":"1px rgb(43, 43, 49)","radius":"10px"}
+{"el":"div","box":[450,151,972,41],"bg":"rgb(24, 24, 27)","border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"0px 8px 0px 12px"}
+{"el":"span","box":[462,167,8,8],"bg":"rgb(152, 152, 162)","radius":"999px"}
+{"el":"button","box":[478,157,31.1,28]}
+{"el":"span","box":[478,163,31.1,16],"text":"Bash","font":"13px/normal 600 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[517.1,161,32.3,20],"bg":"rgb(42, 42, 48)","radius":"999px","pad":"0px 8px"}
+{"el":"span","box":[525.1,164,16.3,14],"text":"5.3","font":"11px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[557.5,163.5,55.1,15],"text":"~/srv/app","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[1386,157,28,28],"name":"Session actions","radius":"8px","pad":"1px 6px"}
+{"el":"svg","box":[1392,163,16,16],"color":"none","path":""}
+{"el":"div","box":[450,192,972,663],"bg":"rgb(17, 17, 19)","pad":"12px 16px"}
+{"el":"span","box":[466,206,70.2,17],"text":"~/srv/app","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[544,206,7.8,17],"text":"$","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[559.6,206,15.6,17],"text":"ls","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[466,228.1,444.6,17],"text":"logs/   src/   config/   backups/   deploy.sh   README.md","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[466,256.2,70.2,17],"text":"~/srv/app","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[548.2,256.2,124.8,17],"text":"main · 4 changed","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(210, 166, 255)"}
+{"el":"span","box":[685,256.2,78,17],"text":"took 0.2 s","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[466,285.4,7.8,17],"text":"$","font":"13px/22.1px 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"input","box":[481.8,276.3,924.2,22.1],"name":"Type a command"}
+{"el":"div","box":[233,863,1198,29],"border":["1px rgb(43, 43, 49)",0,0,0],"pad":"0px 14px"}
+{"el":"span","box":[247,870.5,62.7,15],"text":"2 terminals","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[1189.3,870.5,155,15],"text":"Prototype with sample data","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[1356.3,866,60.8,24],"name":"Shell","radius":"8px","pad":"0px 6px"}
+{"el":"span","box":[1362.3,870.5,48.8,15],"text":"Bash 5.3","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}

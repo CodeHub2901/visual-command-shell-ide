@@ -32,6 +32,12 @@
 - Linux remains the active platform until its beta publication is approved;
   macOS and Windows remain deferred.
 
+## UI redesign (GPUI)
+
+- The approved, final design is in `docs/gpui-redesign/`. Read its `README.md`
+  before any UI work and reproduce it exactly; don't change the design without
+  maintainer approval.
+
 ## Project structure
 
 - **Monorepo** (pnpm workspaces) with three packages:

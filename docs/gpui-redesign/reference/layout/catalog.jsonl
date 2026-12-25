@@ -1,0 +1,450 @@
+{"el":"div","box":[0,0,1440,900],"bg":"rgb(18, 18, 20)"}
+{"el":"button","box":[10,6,32,32],"name":"Toggle sidebar","radius":"8px"}
+{"el":"svg","box":[18,14,16,16],"color":"rgb(182, 182, 192)","path":"M4 6.500a1.500 1.500 0 0 1 1.500-1.500h13a1.500 1.500 0 0 1 1.500 1.500v11a1.500 1.500 0 0 1-1.500 1.500h-13a1.500 1.500 0 0 1-1.500-1.500zM9 5v14"}
+{"el":"div","box":[55,6,200,32],"bg":"rgb(44, 44, 50)","radius":"8px","shadow":"rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.35) 0px 1px 3px 0px"}
+{"el":"button","box":[55,6,172,32],"radius":"8px","pad":"0px 4px 0px 10px"}
+{"el":"svg","box":[65,14,16,16],"color":"rgb(169, 193, 255)","path":"M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"}
+{"el":"span","box":[89,14,47.3,16],"text":"Catalog","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[227,10,24,24],"name":"Close Catalog","radius":"7px"}
+{"el":"svg","box":[232,15,14,14],"color":"rgb(182, 182, 192)","path":"M7 7l10 10M17 7L7 17"}
+{"el":"button","box":[260,6,172,32],"radius":"8px","pad":"0px 4px 0px 10px"}
+{"el":"svg","box":[270,14,16,16],"color":"rgb(255, 158, 100)","path":"M5 7l4 5-4 5M12 17h7"}
+{"el":"span","box":[294,14,108.2,16],"text":"clean-old-logs.sh","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[432,10,24,24],"name":"Close clean-old-logs.sh","radius":"7px","opacity":"0"}
+{"el":"svg","box":[437,15,14,14],"color":"rgb(182, 182, 192)","path":"M7 7l10 10M17 7L7 17"}
+{"el":"span","box":[462,14,1,16],"bg":"rgb(43, 43, 49)"}
+{"el":"button","box":[465,6,172,32],"radius":"8px","pad":"0px 4px 0px 10px"}
+{"el":"svg","box":[475,14,16,16],"color":"rgb(182, 182, 192)","path":"M4 5h16v14H4zM8 10l3 2-3 3M13 15h3"}
+{"el":"span","box":[499,14,76.2,16],"text":"nginx-errors","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[637,10,24,24],"name":"Close nginx-errors","radius":"7px","opacity":"0"}
+{"el":"svg","box":[642,15,14,14],"color":"rgb(182, 182, 192)","path":"M7 7l10 10M17 7L7 17"}
+{"el":"button","box":[675,8,28,28],"name":"New tab","bg":"rgb(44, 44, 50)","radius":"999px","shadow":"rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.35) 0px 1px 3px 0px"}
+{"el":"svg","box":[682,15,14,14],"color":"rgb(182, 182, 192)","path":"M12 6v12M6 12h12"}
+{"el":"button","box":[1328,6,32,32],"name":"Minimize","radius":"8px"}
+{"el":"svg","box":[1336,14,16,16],"color":"rgb(182, 182, 192)","path":"M6 12.500h12"}
+{"el":"button","box":[1364,6,32,32],"name":"Maximize","radius":"8px"}
+{"el":"svg","box":[1372,14,16,16],"color":"rgb(182, 182, 192)","path":"M6.500 6.500h11v11h-11z"}
+{"el":"button","box":[1400,6,32,32],"name":"Close window","radius":"8px"}
+{"el":"svg","box":[1408,14,16,16],"color":"rgb(182, 182, 192)","path":"M6.500 6.500l11 11M17.500 6.500l-11 11"}
+{"el":"button","box":[10,50,32,32],"name":"Back","radius":"8px"}
+{"el":"svg","box":[18,58,16,16],"color":"rgb(182, 182, 192)","path":"M19 12H5M11 6l-6 6 6 6"}
+{"el":"button","box":[44,50,32,32],"name":"Forward","radius":"8px","opacity":"0.4"}
+{"el":"svg","box":[52,58,16,16],"color":"rgb(182, 182, 192)","path":"M5 12h14M13 6l6 6-6 6"}
+{"el":"button","box":[84,48,1308,36],"name":"Open command bar","bg":"rgb(20, 20, 22)","border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 12px 0px 14px"}
+{"el":"svg","box":[99,58,16,16],"color":"rgb(182, 182, 192)","path":"M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"}
+{"el":"span","box":[123,58,53.9,16],"text":"Discover","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"svg","box":[184.9,60,12,12],"color":"rgb(152, 152, 162)","path":"M9 6l6 6-6 6"}
+{"el":"span","box":[204.9,58,47.3,16],"text":"Catalog","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"svg","box":[260.2,60,12,12],"color":"rgb(152, 152, 162)","path":"M9 6l6 6-6 6"}
+{"el":"span","box":[280.2,58,24.6,16],"text":"find","font":"13px/normal 600 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[1320,58.5,35,15],"text":"Ctrl+L","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"svg","box":[1363,58,16,16],"color":"rgb(182, 182, 192)","path":"M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"}
+{"el":"button","box":[1400,50,32,32],"name":"Keyboard shortcuts","radius":"8px"}
+{"el":"svg","box":[1408,58,16,16],"color":"rgb(182, 182, 192)","path":"M4 7h16v10H4zM8 10.500h.01M12 10.500h.01M16 10.500h.01M8.500 14h7"}
+{"el":"button","box":[10,94,202,28],"name":"Home","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,100,16,16],"color":"rgb(169, 193, 255)","path":"M4 11l8-7 8 7v9h-5v-6H9v6H4z"}
+{"el":"span","box":[46,100,36.4,16],"text":"Home","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[20,130,50.5,15],"text":"Discover","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,149,202,28],"name":"Catalog","bg":"rgb(44, 44, 50)","radius":"8px","shadow":"rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.35) 0px 1px 3px 0px","pad":"0px 10px"}
+{"el":"svg","box":[20,155,16,16],"color":"rgb(169, 193, 255)","path":"M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"}
+{"el":"span","box":[46,155,48,16],"text":"Catalog","font":"13px/normal 500 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[188.6,156,13.4,14],"text":"25","font":"11px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[10,177,202,28],"name":"Manuals","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,183,16,16],"color":"rgb(169, 193, 255)","path":"M5 4h10l4 4v12H5zM9 10h6M9 14h6"}
+{"el":"span","box":[46,183,51.7,16],"text":"Manuals","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[20,213,28.6,15],"text":"Build","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,232,202,28],"name":"Flow","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,238,16,16],"color":"rgb(169, 193, 255)","path":"M4 6h7M4 12h16M4 18h11M11 4.500v3M17 9.500l3 2.500-3 2.500M15 16.500v3"}
+{"el":"span","box":[46,238,29,16],"text":"Flow","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,260,202,28],"name":"Guided","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,266,16,16],"color":"rgb(169, 193, 255)","path":"M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M8 15v4"}
+{"el":"span","box":[46,266,44,16],"text":"Guided","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,288,202,28],"name":"Script","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,294,16,16],"color":"rgb(169, 193, 255)","path":"M5 7l4 5-4 5M12 17h7"}
+{"el":"span","box":[46,294,36.2,16],"text":"Script","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[20,324,88.1,15],"text":"Review and run","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,343,202,28],"name":"Review","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,349,16,16],"color":"rgb(169, 193, 255)","path":"M12 4l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V7zM9 12l2 2 4-4"}
+{"el":"span","box":[46,349,44,16],"text":"Review","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,371,202,28],"name":"Terminal","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,377,16,16],"color":"rgb(169, 193, 255)","path":"M4 5h16v14H4zM8 10l3 2-3 3M13 15h3"}
+{"el":"span","box":[46,377,52.7,16],"text":"Terminal","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,399,202,28],"name":"History","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,405,16,16],"color":"rgb(169, 193, 255)","path":"M12 7v5l3 2M4 12a8 8 0 1 0 3-6.2M4 4v4h4"}
+{"el":"span","box":[46,405,44,16],"text":"History","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[194.9,406,7.1,14],"text":"4","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,435,40.4,15],"text":"Library","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,454,202,28],"name":"Projects","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,460,16,16],"color":"rgb(169, 193, 255)","path":"M4 6h6l2 2h8v11H4z"}
+{"el":"span","box":[46,460,49.9,16],"text":"Projects","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.2,461,6.8,14],"text":"6","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,482,202,28],"name":"Bookmarks","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,488,16,16],"color":"rgb(169, 193, 255)","path":"M7 4h10v16l-5-4-5 4z"}
+{"el":"span","box":[46,488,69,16],"text":"Bookmarks","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[194.9,489,7.1,14],"text":"4","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,518,30.9,15],"text":"Tools","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,537,202,28],"name":"Files","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,543,16,16],"color":"rgb(169, 193, 255)","path":"M4 6h6l2 2h8v11H4zM8 13h8"}
+{"el":"span","box":[46,543,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,565,202,28],"name":"Processes","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,571,16,16],"color":"rgb(169, 193, 255)","path":"M4 13h4l2-6 4 11 2-5h4"}
+{"el":"span","box":[46,571,64,16],"text":"Processes","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[10,593,202,28],"name":"Git","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,599,16,16],"color":"rgb(169, 193, 255)","path":"M7 8.5v7M7 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM7 19.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 10.500c0 3-4 3-8 5"}
+{"el":"span","box":[46,599,17.1,16],"text":"Git","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[194.9,600,7.1,14],"text":"4","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,629,35,15],"text":"Assist","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,648,202,28],"name":"AI assistant","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,654,16,16],"color":"rgb(169, 193, 255)","path":"M12 4l1.8 5.2L19 11l-5.2 1.8L12 18l-1.8-5.2L5 11l5.2-1.8zM19 17v3M17.5 18.5h3"}
+{"el":"span","box":[46,654,70.7,16],"text":"AI assistant","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[150.6,655,51.4,14],"text":"Proposals","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[20,684,27.7,15],"text":"Tags","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,703,202,28],"name":"maintenance","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,709,16,16],"color":"rgb(255, 171, 122)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,709,78.9,16],"text":"maintenance","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.3,710,6.7,14],"text":"2","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,731,202,28],"name":"logs","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,737,16,16],"color":"rgb(127, 199, 255)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,737,25.8,16],"text":"logs","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.3,738,6.7,14],"text":"2","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,759,202,28],"name":"deploy","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,765,16,16],"color":"rgb(199, 160, 255)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,765,41.5,16],"text":"deploy","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[197.5,766,4.5,14],"text":"1","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,787,202,28],"name":"network","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,793,16,16],"color":"rgb(255, 159, 191)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,793,50.1,16],"text":"network","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[197.5,794,4.5,14],"text":"1","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[10,815,202,28],"name":"daily","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,821,16,16],"color":"rgb(159, 217, 138)","path":"M4 12.500V5.500A1.500 1.500 0 0 1 5.500 4h7l7.500 7.500a1.500 1.500 0 0 1 0 2.100l-6 6a1.500 1.500 0 0 1-2.100 0zM8.500 8.500h.01"}
+{"el":"span","box":[46,821,28.9,16],"text":"daily","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[195.3,822,6.7,14],"text":"2","font":"11px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[10,851,202,1],"bg":"rgb(43, 43, 49)"}
+{"el":"button","box":[10,860,202,32],"name":"Settings","radius":"8px","pad":"0px 10px"}
+{"el":"svg","box":[20,868,16,16],"color":"rgb(236, 236, 241)","path":"M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"}
+{"el":"span","box":[46,868,50.1,16],"text":"Settings","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"main","box":[232,92,1200,802],"bg":"rgb(29, 29, 33)","border":"1px rgb(43, 43, 49)","radius":"12px"}
+{"el":"div","box":[233,93,1198,730],"bg":"rgb(29, 29, 33)"}
+{"el":"div","box":[245,100,1174,38],"bg":"rgb(20, 20, 22)","border":"1px rgb(43, 43, 49)","radius":"8px","pad":"0px 12px"}
+{"el":"svg","box":[258,111.5,15,15],"color":"rgb(152, 152, 162)","path":"M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"}
+{"el":"label","box":[-9999,111,114.6,16],"text":"Search commands","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"input","box":[281,110,1069.7,18],"pad":"1px 2px"}
+{"el":"span","box":[1358.7,111.5,47.3,15],"text":"25 of 25","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[233,145,1198,49],"name":"Categories","border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"0px 12px 8px"}
+{"el":"button","box":[245,151,39,28],"bg":"rgb(236, 236, 241)","border":"1px rgb(236, 236, 241)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[257,157.5,15,15],"text":"All","font":"12px/normal 600 Inter","color":"rgb(29, 29, 33)"}
+{"el":"button","box":[290,151,50.2,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[302,157.5,26.2,15],"text":"Files","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[346.3,151,63.8,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[358.3,157.5,39.8,15],"text":"Search","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[416.1,151,48.3,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[428.1,157.5,24.3,15],"text":"Text","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[470.3,151,68.3,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[482.3,157.5,44.3,15],"text":"Storage","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[544.7,151,83,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[556.7,157.5,59,15],"text":"Processes","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[633.7,151,66.1,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[645.7,157.5,42.1,15],"text":"System","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[705.8,151,89.6,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[717.8,157.5,65.6,15],"text":"Networking","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[801.4,151,92.9,28],"border":"1px rgb(43, 43, 49)","radius":"999px","pad":"0px 11px"}
+{"el":"span","box":[813.4,157.5,68.9,15],"text":"Permissions","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"div","box":[245,206,844,56],"bg":"rgba(58, 107, 236, 0.16)","radius":"10px","pad":"12px 14px"}
+{"el":"b","box":[259,225.3,271.4,16],"text":"Pick a command and we'll build it with you.","font":"13px/19.5px 700 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[534.1,225.3,201.7,16],"text":"Or type one in the command bar.","font":"13px/19.5px 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[795.4,218,117.5,32],"text":"Start in Guided","font":"13px/normal 600 Inter","color":"rgb(255, 255, 255)","bg":"rgb(58, 107, 236)","radius":"8px","pad":"0px 12px"}
+{"el":"button","box":[924.9,218,110.1,32],"text":"I prefer Script","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)","bg":"rgb(44, 44, 50)","border":"1px rgb(43, 43, 49)","radius":"8px","pad":"0px 12px"}
+{"el":"button","box":[1047,220,28,28],"name":"Dismiss","text":"✕","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)","radius":"7px","pad":"1px 6px"}
+{"el":"span","box":[255,275.5,389.5,15],"text":"Command","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,275.5,149.8,15],"text":"Category","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[794.3,275.5,134.8,15],"text":"Risk","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[929.2,275.5,149.8,15],"text":"On this machine","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[241,300,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,307,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,311,6.6,14],"text":"l","font":"11px/normal 600 JetBrains Mono","color":"rgb(227, 180, 91)"}
+{"el":"span","box":[287,309.5,15.6,17],"text":"ls","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[312.6,310,137.3,16],"text":"List directory contents","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,310,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,315,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,310.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,310.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,338,852,36],"bg":"rgb(42, 46, 58)","radius":"8px","shadow":"rgb(61, 68, 88) 0px 0px 0px 1px inset","pad":"0px 14px"}
+{"el":"span","box":[255,345,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,349,6.6,14],"text":"f","font":"11px/normal 600 JetBrains Mono","color":"rgb(169, 193, 255)"}
+{"el":"span","box":[287,347.5,31.2,17],"text":"find","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[328.2,348,205.1,16],"text":"Search for files in a directory tree","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,348,43.1,16],"text":"Search","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,353,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,348.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,348.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,376,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,383,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,387,6.6,14],"text":"g","font":"11px/normal 600 JetBrains Mono","color":"rgb(127, 199, 255)"}
+{"el":"span","box":[287,385.5,31.2,17],"text":"grep","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[328.2,386,183.9,16],"text":"Print lines that match patterns","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,386,26.3,16],"text":"Text","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,391,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,386.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,386.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,414,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,421,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,425,6.6,14],"text":"d","font":"11px/normal 600 JetBrains Mono","color":"rgb(214, 192, 143)"}
+{"el":"span","box":[287,423.5,15.6,17],"text":"du","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[312.6,424,155.9,16],"text":"Estimate disk space used","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,424,48,16],"text":"Storage","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,429,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,424.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,424.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,452,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,459,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,463,6.6,14],"text":"p","font":"11px/normal 600 JetBrains Mono","color":"rgb(199, 160, 255)"}
+{"el":"span","box":[287,461.5,15.6,17],"text":"ps","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[312.6,462,151.9,16],"text":"Show running processes","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,462,64,16],"text":"Processes","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,467,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,462.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,462.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,490,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,497,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,501,6.6,14],"text":"s","font":"11px/normal 600 JetBrains Mono","color":"rgb(143, 214, 200)"}
+{"el":"span","box":[287,499.5,70.2,17],"text":"systemctl","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[367.2,500,148.2,16],"text":"Control system services","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,500,45.6,16],"text":"System","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,505,6,6],"bg":"rgb(240, 199, 94)","radius":"999px"}
+{"el":"span","box":[808.3,500.5,46.3,15],"text":"Medium","font":"12px/normal 500 Inter","color":"rgb(240, 199, 94)"}
+{"el":"span","box":[929.2,500.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,528,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,535,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,539,6.6,14],"text":"t","font":"11px/normal 600 JetBrains Mono","color":"rgb(227, 180, 91)"}
+{"el":"span","box":[287,537.5,23.4,17],"text":"tar","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,538,169.3,16],"text":"Create and extract archives","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,538,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,543,6,6],"bg":"rgb(240, 199, 94)","radius":"999px"}
+{"el":"span","box":[808.3,538.5,46.3,15],"text":"Medium","font":"12px/normal 500 Inter","color":"rgb(240, 199, 94)"}
+{"el":"span","box":[929.2,538.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,566,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,573,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,577,6.6,14],"text":"c","font":"11px/normal 600 JetBrains Mono","color":"rgb(255, 159, 191)"}
+{"el":"span","box":[287,575.5,31.2,17],"text":"curl","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[328.2,576,199.8,16],"text":"Transfer data from or to a server","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,576,71.1,16],"text":"Networking","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,581,6,6],"bg":"rgb(240, 199, 94)","radius":"999px"}
+{"el":"span","box":[808.3,576.5,46.3,15],"text":"Medium","font":"12px/normal 500 Inter","color":"rgb(240, 199, 94)"}
+{"el":"span","box":[929.2,576.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,604,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,611,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,615,6.6,14],"text":"p","font":"11px/normal 600 JetBrains Mono","color":"rgb(255, 159, 191)"}
+{"el":"span","box":[287,613.5,31.2,17],"text":"ping","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[328.2,614,189.8,16],"text":"Check whether a host answers","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,614,71.1,16],"text":"Networking","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,619,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,614.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,614.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,642,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,649,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,653,6.6,14],"text":"c","font":"11px/normal 600 JetBrains Mono","color":"rgb(255, 171, 122)"}
+{"el":"span","box":[287,651.5,39,17],"text":"chmod","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[336,652,148.1,16],"text":"Change file permissions","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,652,74.7,16],"text":"Permissions","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,657,6,6],"bg":"rgb(255, 158, 100)","radius":"999px"}
+{"el":"span","box":[808.3,652.5,26.6,15],"text":"High","font":"12px/normal 500 Inter","color":"rgb(255, 158, 100)"}
+{"el":"span","box":[929.2,652.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,680,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,687,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,691,6.6,14],"text":"r","font":"11px/normal 600 JetBrains Mono","color":"rgb(227, 180, 91)"}
+{"el":"span","box":[287,689.5,15.6,17],"text":"rm","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[312.6,690,141.2,16],"text":"Remove files or folders","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,690,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,695,6,6],"bg":"rgb(255, 158, 100)","radius":"999px"}
+{"el":"span","box":[808.3,690.5,26.6,15],"text":"High","font":"12px/normal 500 Inter","color":"rgb(255, 158, 100)"}
+{"el":"span","box":[929.2,690.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,718,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,725,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,729,6.6,14],"text":"m","font":"11px/normal 600 JetBrains Mono","color":"rgb(214, 192, 143)"}
+{"el":"span","box":[287,727.5,39,17],"text":"mount","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[336,728,117.1,16],"text":"Attach a filesystem","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,728,48,16],"text":"Storage","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,733,6,6],"bg":"rgb(255, 133, 133)","radius":"999px"}
+{"el":"span","box":[808.3,728.5,40.6,15],"text":"Critical","font":"12px/normal 500 Inter","color":"rgb(255, 133, 133)"}
+{"el":"span","box":[929.2,728.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,756,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,763,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,767,6.6,14],"text":"r","font":"11px/normal 600 JetBrains Mono","color":"rgb(169, 193, 255)"}
+{"el":"span","box":[287,765.5,15.6,17],"text":"rg","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[312.6,766,143.9,16],"text":"Search text in files, fast","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,766,43.1,16],"text":"Search","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,771,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,766.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,766.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,794,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,801,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,805,6.6,14],"text":"f","font":"11px/normal 600 JetBrains Mono","color":"rgb(169, 193, 255)"}
+{"el":"span","box":[287,803.5,15.6,17],"text":"fd","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[312.6,804,159.2,16],"text":"Find files by name, simply","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,804,43.1,16],"text":"Search","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,809,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,804.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,804.5,70.8,15],"text":"Not installed","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[241,832,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,839,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,843,6.6,14],"text":"f","font":"11px/normal 600 JetBrains Mono","color":"rgb(169, 193, 255)"}
+{"el":"span","box":[287,841.5,23.4,17],"text":"fzf","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,842,166.1,16],"text":"Pick from any list by typing","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,842,43.1,16],"text":"Search","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,847,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,842.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,842.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,870,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,877,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,881,6.6,14],"text":"c","font":"11px/normal 600 JetBrains Mono","color":"rgb(227, 180, 91)"}
+{"el":"span","box":[287,879.5,23.4,17],"text":"cat","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,880,61.7,16],"text":"Print a file","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,880,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,885,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,880.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,880.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,908,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,915,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,919,6.6,14],"text":"b","font":"11px/normal 600 JetBrains Mono","color":"rgb(227, 180, 91)"}
+{"el":"span","box":[287,917.5,23.4,17],"text":"bat","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,918,132.7,16],"text":"Print a file with colors","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,918,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,923,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,918.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,918.5,70.8,15],"text":"Not installed","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[241,946,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,953,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,957,6.6,14],"text":"l","font":"11px/normal 600 JetBrains Mono","color":"rgb(227, 180, 91)"}
+{"el":"span","box":[287,955.5,23.4,17],"text":"lsd","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,956,138,16],"text":"List a folder with icons","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,956,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,961,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,956.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,956.5,70.8,15],"text":"Not installed","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[241,984,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,991,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,995,6.6,14],"text":"r","font":"11px/normal 600 JetBrains Mono","color":"rgb(227, 180, 91)"}
+{"el":"span","box":[287,993.5,39,17],"text":"rsync","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[336,994,152.8,16],"text":"Copy only what changed","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,994,28.4,16],"text":"Files","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,999,6,6],"bg":"rgb(240, 199, 94)","radius":"999px"}
+{"el":"span","box":[808.3,994.5,46.3,15],"text":"Medium","font":"12px/normal 500 Inter","color":"rgb(240, 199, 94)"}
+{"el":"span","box":[929.2,994.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,1022,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,1029,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,1033,6.6,14],"text":"j","font":"11px/normal 600 JetBrains Mono","color":"rgb(127, 199, 255)"}
+{"el":"span","box":[287,1031.5,15.6,17],"text":"jq","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[312.6,1032,146.2,16],"text":"Read and change JSON","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,1032,26.3,16],"text":"Text","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,1037,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,1032.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,1032.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,1060,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,1067,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,1071,6.6,14],"text":"s","font":"11px/normal 600 JetBrains Mono","color":"rgb(127, 199, 255)"}
+{"el":"span","box":[287,1069.5,23.4,17],"text":"sed","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,1070,143.5,16],"text":"Find and replace in text","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,1070,26.3,16],"text":"Text","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,1075,6,6],"bg":"rgb(240, 199, 94)","radius":"999px"}
+{"el":"span","box":[808.3,1070.5,46.3,15],"text":"Medium","font":"12px/normal 500 Inter","color":"rgb(240, 199, 94)"}
+{"el":"span","box":[929.2,1070.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,1098,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,1105,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,1109,6.6,14],"text":"b","font":"11px/normal 600 JetBrains Mono","color":"rgb(199, 160, 255)"}
+{"el":"span","box":[287,1107.5,31.2,17],"text":"btop","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[328.2,1108,221.2,16],"text":"Watch CPU, memory and processes","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,1108,64,16],"text":"Processes","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,1113,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,1108.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,1108.5,70.8,15],"text":"Not installed","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[241,1136,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,1143,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,1147,6.6,14],"text":"s","font":"11px/normal 600 JetBrains Mono","color":"rgb(255, 159, 191)"}
+{"el":"span","box":[287,1145.5,23.4,17],"text":"ssh","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,1146,208.7,16],"text":"Open a shell on another computer","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,1146,71.1,16],"text":"Networking","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,1151,6,6],"bg":"rgb(240, 199, 94)","radius":"999px"}
+{"el":"span","box":[808.3,1146.5,46.3,15],"text":"Medium","font":"12px/normal 500 Inter","color":"rgb(240, 199, 94)"}
+{"el":"span","box":[929.2,1146.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,1174,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,1181,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,1185,6.6,14],"text":"g","font":"11px/normal 600 JetBrains Mono","color":"rgb(143, 214, 200)"}
+{"el":"span","box":[287,1183.5,23.4,17],"text":"git","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[320.4,1184,135.4,16],"text":"Track changes to files","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,1184,45.6,16],"text":"System","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,1189,6,6],"bg":"rgb(240, 199, 94)","radius":"999px"}
+{"el":"span","box":[808.3,1184.5,46.3,15],"text":"Medium","font":"12px/normal 500 Inter","color":"rgb(240, 199, 94)"}
+{"el":"span","box":[929.2,1184.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[241,1212,852,36],"radius":"8px","pad":"0px 14px"}
+{"el":"span","box":[255,1219,22,22],"bg":"rgb(42, 42, 48)","radius":"7px"}
+{"el":"span","box":[262.7,1223,6.6,14],"text":"t","font":"11px/normal 600 JetBrains Mono","color":"rgb(143, 214, 200)"}
+{"el":"span","box":[287,1221.5,31.2,17],"text":"tmux","font":"13px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[328.2,1222,141.7,16],"text":"Keep terminals running","font":"13px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[644.5,1222,45.6,16],"text":"System","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[794.3,1227,6,6],"bg":"rgb(127, 214, 160)","radius":"999px"}
+{"el":"span","box":[808.3,1222.5,23.8,15],"text":"Low","font":"12px/normal 500 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[929.2,1222.5,47.5,15],"text":"Installed","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"aside","box":[1111,194,320,629],"name":"Inspector","bg":"rgb(24, 24, 27)","border":[0,0,0,"1px rgb(43, 43, 49)"],"pad":"16px"}
+{"el":"div","box":[1128,210,287,15],"text":"Command","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[1128,235,44,44],"bg":"rgb(42, 42, 48)","radius":"10px"}
+{"el":"span","box":[1144.6,245.5,10.8,23],"text":"f","font":"18px/normal 600 JetBrains Mono","color":"rgb(169, 193, 255)"}
+{"el":"span","box":[1184,237.5,43.2,23],"text":"find","font":"18px/normal 600 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[1184,260.5,205.1,16],"text":"Search for files in a directory tree","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[1128,289,102.9,24],"bg":"rgba(70, 190, 120, 0.14)","radius":"999px","pad":"0px 9px"}
+{"el":"span","box":[1137,293.5,84.9,15],"text":"Low on its own","font":"12px/normal 400 Inter","color":"rgb(127, 214, 160)"}
+{"el":"span","box":[1236.9,289,87.7,24],"bg":"rgb(42, 42, 48)","radius":"999px","pad":"0px 9px"}
+{"el":"span","box":[1245.9,293.5,69.7,15],"text":"/usr/bin/find","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"div","box":[1128,323,287,15],"text":"Common options","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[1128,342,287,32],"border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"7px 0px"}
+{"el":"span","box":[1128,350,36,16],"text":"-name","font":"12px/normal 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[1202,349,134.6,16],"text":"Match a name pattern","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[1393,351,22,14],"text":"Low","font":"11px/normal 600 Inter","color":"rgb(127, 214, 160)"}
+{"el":"div","box":[1128,374,287,32],"border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"7px 0px"}
+{"el":"span","box":[1128,382,36,16],"text":"-type","font":"12px/normal 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[1202,381,91.1,16],"text":"Files or folders","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[1393,383,22,14],"text":"Low","font":"11px/normal 600 Inter","color":"rgb(127, 214, 160)"}
+{"el":"div","box":[1128,406,287,32],"border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"7px 0px"}
+{"el":"span","box":[1128,414,43.2,16],"text":"-mtime","font":"12px/normal 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[1202,413,126.6,16],"text":"Changed n days ago","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[1393,415,22,14],"text":"Low","font":"11px/normal 600 Inter","color":"rgb(127, 214, 160)"}
+{"el":"div","box":[1128,438,287,32],"border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"7px 0px"}
+{"el":"span","box":[1128,446,43.2,16],"text":"-print","font":"12px/normal 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[1202,445,103.8,16],"text":"Print each match","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[1393,447,22,14],"text":"Low","font":"11px/normal 600 Inter","color":"rgb(127, 214, 160)"}
+{"el":"div","box":[1128,470,287,32],"border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"7px 0px"}
+{"el":"span","box":[1128,478,36,16],"text":"-exec","font":"12px/normal 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[1202,477,118.2,16],"text":"Run on each match","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[1372,479,43,14],"text":"Medium","font":"11px/normal 600 Inter","color":"rgb(240, 199, 94)"}
+{"el":"div","box":[1128,502,287,32],"border":[0,0,"1px rgb(43, 43, 49)",0],"pad":"7px 0px"}
+{"el":"span","box":[1128,510,50.4,16],"text":"-delete","font":"12px/normal 400 JetBrains Mono","color":"rgb(143, 176, 255)"}
+{"el":"span","box":[1202,509,119,16],"text":"Delete every match","font":"13px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"span","box":[1390.3,511,24.7,14],"text":"High","font":"11px/normal 600 Inter","color":"rgb(255, 158, 100)"}
+{"el":"div","box":[1128,544,287,15],"text":"Example","font":"12px/normal 500 Inter","color":"rgb(152, 152, 162)"}
+{"el":"div","box":[1128,565,287,60.4],"bg":"rgb(21, 21, 24)","border":"1px rgb(43, 43, 49)","radius":"8px","pad":"10px 12px"}
+{"el":"span","box":[1141,577,252,35.2],"text":"find ./logs -type f -name '*.log' -mtime +7","font":"12px/19.2px 400 JetBrains Mono","color":"rgb(236, 236, 241)"}
+{"el":"div","box":[1128,635.4,287,60.2],"bg":"rgba(58, 107, 236, 0.16)","radius":"10px","pad":"12px"}
+{"el":"span","box":[1140,648.4,116.9,16],"text":"fd is easier to type","font":"13px/18.85px 700 Inter","color":"rgb(236, 236, 241)"}
+{"el":"span","box":[1140,667.2,91.6,15],"text":"Not installed yet","font":"12px/17.4px 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[1340.1,651.5,62.9,28],"bg":"rgb(44, 44, 50)","border":"1px rgb(43, 43, 49)","radius":"8px","pad":"0px 12px"}
+{"el":"span","box":[1353.1,658,36.9,15],"text":"See fd","font":"12px/normal 600 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[1128,725,287,36],"bg":"rgb(58, 107, 236)","radius":"8px","pad":"1px 6px"}
+{"el":"span","box":[1197.7,735,147.6,16],"text":"Build with find (Guided)","font":"13px/normal 600 Inter","color":"rgb(255, 255, 255)"}
+{"el":"button","box":[1128,771,287,36],"text":"Read the manual","font":"13px/normal 400 Inter","color":"rgb(236, 236, 241)","bg":"rgb(44, 44, 50)","border":"1px rgb(43, 43, 49)","radius":"8px","pad":"1px 6px"}
+{"el":"section","box":[233,823,1198,41],"name":"Terminal","bg":"rgb(17, 17, 19)","border":["1px rgb(43, 43, 49)",0,0,0]}
+{"el":"button","box":[241,830,86.3,28],"text":"Terminal","font":"12px/normal 600 Inter","color":"rgb(182, 182, 192)","radius":"8px","pad":"0px 10px 0px 6px"}
+{"el":"svg","box":[247,837,14,14],"color":"rgb(182, 182, 192)","path":"M10 7l5 5-5 5"}
+{"el":"button","box":[331.3,830,64,28],"bg":"rgb(42, 46, 58)","radius":"8px","pad":"0px 10px"}
+{"el":"span","box":[341.3,840,8,8],"bg":"rgb(152, 152, 162)","radius":"999px"}
+{"el":"span","box":[357.3,836.5,28,15],"text":"Bash","font":"12px/normal 400 Inter","color":"rgb(236, 236, 241)"}
+{"el":"button","box":[399.3,830,106.3,28],"radius":"8px","pad":"0px 10px"}
+{"el":"span","box":[409.3,840,8,8],"bg":"rgb(143, 176, 255)","radius":"999px"}
+{"el":"span","box":[425.3,836.5,70.3,15],"text":"nginx-errors","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}
+{"el":"button","box":[509.6,830,28,28],"name":"New terminal","radius":"8px","pad":"1px 6px"}
+{"el":"svg","box":[516.6,837,14,14],"color":"rgb(182, 182, 192)","path":"M12 6v12M6 12h12"}
+{"el":"button","box":[1395,830,28,28],"name":"Open terminal page","radius":"8px"}
+{"el":"svg","box":[1401,836,16,16],"color":"rgb(182, 182, 192)","path":"M14 5h5v5M19 5l-6 6M10 19H5v-5M5 19l6-6"}
+{"el":"div","box":[233,864,1198,29],"border":["1px rgb(43, 43, 49)",0,0,0],"pad":"0px 14px"}
+{"el":"span","box":[247,871.5,164,15],"text":"25 commands · find selected","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"span","box":[1189.3,871.5,155,15],"text":"Prototype with sample data","font":"12px/normal 400 Inter","color":"rgb(152, 152, 162)"}
+{"el":"button","box":[1356.3,867,60.8,24],"name":"Shell","radius":"8px","pad":"0px 6px"}
+{"el":"span","box":[1362.3,871.5,48.8,15],"text":"Bash 5.3","font":"12px/normal 400 Inter","color":"rgb(182, 182, 192)"}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prototype part — Files, Processes and Git</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 100%; height: {{a.bodyH}}px; display: flex; flex-direction: column; background: {{a.t.panel}}; color: {{a.t.text}}; font-family: Inter, system-ui, sans-serif; font-size: {{a.t.f13}}px; overflow: hidden">
+  <sc-if value="{{a.notReady}}" hint-placeholder-val="{{ false }}"><div style="flex: 1; display: flex; align-items: center; justify-content: center; color: {{a.t.sub}}">Part of the clickable prototype — open “Clickable prototype” and press Play.</div></sc-if>
+
+  <!-- ===== Files ===== -->
+  <sc-if value="{{a.isFiles}}" hint-placeholder-val="{{ false }}">
+    <div style="height: 48px; flex: none; display: flex; align-items: center; gap: 4px; padding: 0 12px 0 16px; border-bottom: 1px solid {{a.t.border}}">
+      <sc-for list="{{a.fl.crumbs}}" as="c" hint-placeholder-count="2"><button onClick="{{c.pick}}" style="height: 28px; padding: 0 6px; border: 0; border-radius: {{a.t.rs}}px; background: transparent; color: {{c.fg}}; font: inherit; font-family: {{a.t.mono}}; font-weight: {{c.weight}}; cursor: pointer">{{c.label}}</button><sc-if value="{{c.more}}" hint-placeholder-val="{{ false }}"><span style="color: {{a.t.muted}}">/</span></sc-if></sc-for>
+      <div style="flex: 1"></div>
+      <label style="width: 220px; height: 32px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 0 10px; border-radius: {{a.t.rs}}px; border: 1px solid {{a.t.border}}; background: {{a.t.input}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="{{a.t.muted}}" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"></path></svg><input aria-label="Find a file" value="{{a.fl.q}}" onChange="{{a.fl.onQ}}" placeholder="Find any file" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: {{a.t.text}}; font: inherit"></label>
+      <button aria-haspopup="menu" onClick="{{a.fl.jump}}" style="height: 32px; margin-left: 8px; display: flex; align-items: center; gap: 6px; padding: 0 10px 0 12px; border: 1px solid {{a.t.border}}; border-radius: {{a.t.rs}}px; background: {{a.t.raised}}; color: {{a.t.text}}; font: inherit; cursor: pointer">Jump to folder<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"></path></svg></button>
+    </div>
+    <div style="flex: 1; min-height: 0; display: flex">
+      <div style="width: 440px; flex: none; display: flex; flex-direction: column; border-right: 1px solid {{a.t.border}}; box-sizing: border-box">
+        <div style="height: 32px; flex: none; display: grid; grid-template-columns: minmax(0, 1fr) 72px 96px; align-items: center; gap: 12px; padding: 0 20px; font-size: {{a.t.f12}}px; color: {{a.t.muted}}"><span>Name</span><span style="text-align: right">Size</span><span style="text-align: right">Changed</span></div>
+        <div style="flex: 1; min-height: 0; overflow: auto; padding: 0 8px 8px; display: flex; flex-direction: column; gap: 2px">
+          <sc-for list="{{a.fl.rows}}" as="r" hint-placeholder-count="6">
+            <button onClick="{{r.pick}}" style="height: {{a.t.listRow}}px; flex: none; display: grid; grid-template-columns: minmax(0, 1fr) 72px 96px; align-items: center; gap: 12px; padding: 0 12px; border: 0; border-radius: {{a.t.rs}}px; background: {{r.bg}}; box-shadow: {{r.ring}}; color: {{a.t.text}}; font: inherit; text-align: left; cursor: pointer">
+              <span style="display: flex; align-items: center; gap: 10px; min-width: 0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{r.iconFg}}" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="{{r.icon}}"></path></svg><span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: {{r.weight}}">{{r.name}}</span></span>
+              <span style="text-align: right; font-size: {{a.t.f12}}px; color: {{a.t.muted}}; white-space: nowrap">{{r.size}}</span><span style="text-align: right; font-size: {{a.t.f12}}px; color: {{a.t.muted}}; white-space: nowrap">{{r.when}}</span>
+            </button>
+          </sc-for>
+          <sc-if value="{{a.fl.empty}}" hint-placeholder-val="{{ false }}"><div style="padding: 32px; text-align: center; color: {{a.t.muted}}">Nothing here.</div></sc-if>
+        </div>
+      </div>
+      <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; background: {{a.t.card}}">
+        <div style="flex: none; padding: 16px 16px 12px; display: flex; align-items: center; gap: 12px">
+          <div style="flex: 1; min-width: 0"><div style="font-size: {{a.t.f15}}px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{a.fl.sel.name}}</div><div style="margin-top: 2px; font-size: {{a.t.f12}}px; color: {{a.t.muted}}">{{a.fl.sel.meta}}</div></div>
+          <button onClick="{{a.fl.use}}" style="height: 32px; padding: 0 12px; border: 0; border-radius: {{a.t.rs}}px; background: {{a.t.accent}}; color: #ffffff; font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer">{{a.fl.useLabel}}</button>
+          <button aria-haspopup="menu" onClick="{{a.fl.actions}}" style="height: 32px; display: flex; align-items: center; gap: 6px; padding: 0 10px 0 12px; border: 1px solid {{a.t.border}}; border-radius: {{a.t.rs}}px; background: {{a.t.raised}}; color: {{a.t.text}}; font: inherit; cursor: pointer">More<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"></path></svg></button>
+        </div>
+        <div style="flex: 1; min-height: 0; margin: 0 16px 16px; border-radius: {{a.t.rm}}px; border: 1px solid {{a.t.border}}; background: {{a.t.code}}; overflow: auto; padding: 12px 0; box-sizing: border-box; font-family: {{a.t.mono}}; font-size: {{a.t.codeSize}}px; line-height: {{a.t.codeLh}}">
+          <sc-for list="{{a.fl.body}}" as="l" hint-placeholder-count="5"><div style="display: flex; padding: 0 16px 0 0"><span style="width: 48px; flex: none; padding-right: 16px; box-sizing: border-box; text-align: right; color: {{a.t.muted}}">{{l.n}}</span><span style="flex: 1; min-width: 0; white-space: pre-wrap; word-break: break-word; color: {{l.fg}}">{{l.text}}</span></div></sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== Processes ===== -->
+  <sc-if value="{{a.isProcesses}}" hint-placeholder-val="{{ false }}">
+    <div style="height: 48px; flex: none; display: flex; align-items: center; gap: 12px; padding: 0 12px 0 16px; border-bottom: 1px solid {{a.t.border}}">
+      <span style="font-weight: 600; font-size: {{a.t.f14}}px">Processes</span><span style="color: {{a.t.muted}}; font-size: {{a.t.f12}}px">{{a.pr.summary}}</span>
+      <div style="flex: 1"></div>
+      <label style="width: 220px; height: 32px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 0 10px; border-radius: {{a.t.rs}}px; border: 1px solid {{a.t.border}}; background: {{a.t.input}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="{{a.t.muted}}" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"></path></svg><input aria-label="Find a process" value="{{a.pr.q}}" onChange="{{a.pr.onQ}}" placeholder="Name or number" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: {{a.t.text}}; font: inherit"></label>
+      <button aria-haspopup="menu" onClick="{{a.pr.sortMenu}}" style="height: 32px; display: flex; align-items: center; gap: 6px; padding: 0 10px 0 12px; border: 1px solid {{a.t.border}}; border-radius: {{a.t.rs}}px; background: {{a.t.raised}}; color: {{a.t.text}}; font: inherit; white-space: nowrap; cursor: pointer">{{a.pr.sortLabel}}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"></path></svg></button>
+    </div>
+    <div style="flex: 1; min-height: 0; display: flex">
+      <div style="flex: 1; min-width: 0; overflow: auto; padding: 0 8px 8px; box-sizing: border-box; display: flex; flex-direction: column; gap: 2px">
+        <div style="height: 34px; flex: none; display: grid; grid-template-columns: 64px 128px minmax(0, 1fr) 88px 72px 88px; align-items: center; gap: 12px; padding: 0 12px; font-size: {{a.t.f12}}px; color: {{a.t.muted}}"><span>Number</span><span>Name</span><span>Command</span><span>User</span><span style="text-align: right">CPU</span><span style="text-align: right">Memory</span></div>
+        <sc-for list="{{a.pr.rows}}" as="r" hint-placeholder-count="6">
+          <button onClick="{{r.pick}}" style="height: {{a.t.listRow}}px; flex: none; display: grid; grid-template-columns: 64px 128px minmax(0, 1fr) 88px 72px 88px; align-items: center; gap: 12px; padding: 0 12px; border: 0; border-radius: {{a.t.rs}}px; background: {{r.bg}}; box-shadow: {{r.ring}}; color: {{a.t.text}}; font: inherit; text-align: left; font-variant-numeric: tabular-nums; cursor: pointer"><span style="color: {{a.t.muted}}">{{r.pid}}</span><span style="font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.name}}</span><span style="font-family: {{a.t.mono}}; font-size: {{a.t.f12}}px; color: {{a.t.sub}}; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.cmd}}</span><span style="color: {{a.t.sub}}">{{r.user}}</span><span style="text-align: right; font-weight: {{r.cpuWeight}}; color: {{r.cpuFg}}">{{r.cpuText}}</span><span style="text-align: right">{{r.memText}}</span></button>
+        </sc-for>
+        <sc-if value="{{a.pr.empty}}" hint-placeholder-val="{{ false }}"><div style="padding: 32px; text-align: center; color: {{a.t.muted}}">No process matches.</div></sc-if>
+      </div>
+      <aside aria-label="Process" style="width: 304px; flex: none; display: flex; flex-direction: column; gap: 12px; padding: 16px; box-sizing: border-box; border-left: 1px solid {{a.t.border}}; background: {{a.t.card}}; overflow: auto">
+        <div style="font-size: {{a.t.f12}}px; font-weight: 500; color: {{a.t.muted}}">Process {{a.pr.sel.pid}}</div>
+        <div style="font-size: {{a.t.f16}}px; font-weight: 600">{{a.pr.sel.name}}</div>
+        <div style="padding: 10px 12px; border-radius: {{a.t.rs}}px; border: 1px solid {{a.t.border}}; background: {{a.t.code}}; font-family: {{a.t.mono}}; font-size: {{a.t.f12}}px; line-height: 1.6; word-break: break-all">{{a.pr.sel.cmd}}</div>
+        <div style="color: {{a.t.sub}}; line-height: 1.5">{{a.pr.sel.advice}}</div>
+        <div style="flex: 1; min-height: 8px"></div>
+        <button onClick="{{a.pr.stop}}" style="height: 36px; flex: none; border: 0; border-radius: {{a.t.rs}}px; background: {{a.t.accent}}; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">Ask it to stop…</button>
+        <button onClick="{{a.pr.kill}}" style="height: 36px; flex: none; border: 1px solid {{a.t.border}}; border-radius: {{a.t.rs}}px; background: {{a.t.raised}}; color: {{a.t.text}}; font: inherit; cursor: pointer">Force it to stop…</button>
+        <div style="font-size: {{a.t.f12}}px; color: {{a.t.muted}}; line-height: 1.45">Both open in Review first, as <span style="font-family: {{a.t.mono}}">{{a.pr.sel.killCmd}}</span>.</div>
+      </aside>
+    </div>
+  </sc-if>
+
+  <!-- ===== Git ===== -->
+  <sc-if value="{{a.isGit}}" hint-placeholder-val="{{ false }}">
+    <div style="height: 48px; flex: none; display: flex; align-items: center; gap: 8px; padding: 0 12px 0 16px; border-bottom: 1px solid {{a.t.border}}">
+      <span style="font-weight: 600; font-size: {{a.t.f14}}px">Git</span>
+      <button aria-haspopup="menu" onClick="{{a.gt.branchMenu}}" style="height: 32px; margin-left: 8px; display: flex; align-items: center; gap: 6px; padding: 0 10px 0 12px; border: 1px solid {{a.t.border}}; border-radius: {{a.t.rs}}px; background: {{a.t.raised}}; color: {{a.t.text}}; font: inherit; font-family: {{a.t.mono}}; cursor: pointer">{{a.gt.branch}}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"></path></svg></button>
+      <span style="color: {{a.t.muted}}; font-size: {{a.t.f12}}px">{{a.gt.summary}}</span>
+      <div style="flex: 1"></div>
+      <sc-for list="{{a.gt.remote}}" as="x" hint-placeholder-count="2"><button onClick="{{x.pick}}" style="height: 32px; padding: 0 12px; border: 1px solid {{a.t.border}}; border-radius: {{a.t.rs}}px; background: {{a.t.raised}}; color: {{a.t.text}}; font: inherit; cursor: pointer">{{x.label}}</button></sc-for>
+      <button aria-haspopup="menu" onClick="{{a.gt.more}}" style="height: 32px; display: flex; align-items: center; gap: 6px; padding: 0 10px 0 12px; border: 1px solid {{a.t.border}}; border-radius: {{a.t.rs}}px; background: {{a.t.raised}}; color: {{a.t.text}}; font: inherit; cursor: pointer">Undo<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"></path></svg></button>
+    </div>
+    <div style="flex: 1; min-height: 0; display: flex">
+      <div style="width: 360px; flex: none; display: flex; flex-direction: column; border-right: 1px solid {{a.t.border}}; box-sizing: border-box">
+        <div style="flex: 1; min-height: 0; overflow: auto; padding: 4px 8px 8px">
+          <sc-for list="{{a.gt.groups}}" as="g" hint-placeholder-count="2">
+            <div style="height: 32px; display: flex; align-items: center; padding: 0 4px 0 12px; font-size: {{a.t.f12}}px; font-weight: 600; color: {{a.t.muted}}"><span style="flex: 1">{{g.title}}</span><sc-if value="{{g.has}}" hint-placeholder-val="{{ true }}"><button onClick="{{g.all}}" style="height: 28px; padding: 0 8px; border: 0; border-radius: {{a.t.rs}}px; background: transparent; color: {{a.t.accentFg}}; font: inherit; cursor: pointer">{{g.allLabel}}</button></sc-if></div>
+            <sc-for list="{{g.rows}}" as="r" hint-placeholder-count="2">
+              <div style="height: {{a.t.listRow}}px; margin-bottom: 2px; display: flex; align-items: center; gap: 4px; padding: 0 4px 0 0; border-radius: {{a.t.rs}}px; background: {{r.bg}}; box-shadow: {{r.ring}}">
+                <button onClick="{{r.pick}}" style="flex: 1; min-width: 0; height: 100%; display: flex; align-items: center; gap: 10px; padding: 0 0 0 12px; border: 0; background: transparent; color: {{a.t.text}}; font: inherit; text-align: left; cursor: pointer"><b style="width: 12px; flex: none; font-family: {{a.t.mono}}; color: {{r.stFg}}">{{r.st}}</b><span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.path}}</span></button>
+                <button onClick="{{r.toggle}}" style="height: 28px; padding: 0 10px; border: 0; border-radius: {{a.t.rs}}px; background: transparent; color: {{a.t.sub}}; font: inherit; font-size: {{a.t.f12}}px; cursor: pointer">{{r.toggleLabel}}</button>
+              </div>
+            </sc-for>
+            <sc-if value="{{g.none}}" hint-placeholder-val="{{ false }}"><div style="padding: 4px 12px 10px; color: {{a.t.muted}}">None</div></sc-if>
+          </sc-for>
+        </div>
+        <div style="flex: none; padding: 12px; border-top: 1px solid {{a.t.border}}; background: {{a.t.card}}; display: flex; flex-direction: column; gap: 8px">
+          <input aria-label="Commit message" value="{{a.gt.msg}}" onChange="{{a.gt.onMsg}}" placeholder="What did you change?" style="height: 36px; box-sizing: border-box; padding: 0 12px; border-radius: {{a.t.rs}}px; border: 1px solid {{a.t.border}}; background: {{a.t.input}}; color: {{a.t.text}}; font: inherit; outline: 0">
+          <button disabled="{{a.gt.cannot}}" onClick="{{a.gt.commit}}" style="height: 36px; border: 0; border-radius: {{a.t.rs}}px; background: {{a.gt.commitBg}}; color: {{a.gt.commitFg}}; font: inherit; font-weight: 600; cursor: {{a.gt.cursor}}">{{a.gt.commitLabel}}</button>
+        </div>
+      </div>
+      <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; background: {{a.t.card}}">
+        <div style="flex: none; padding: 16px 16px 12px"><div style="font-size: {{a.t.f15}}px; font-weight: 600">{{a.gt.sel.path}}</div><div style="margin-top: 2px; font-size: {{a.t.f12}}px; color: {{a.t.muted}}">{{a.gt.sel.note}}</div></div>
+        <div style="flex: 1; min-height: 0; margin: 0 16px 16px; border-radius: {{a.t.rm}}px; border: 1px solid {{a.t.border}}; background: {{a.t.code}}; overflow: auto; padding: 12px 0; box-sizing: border-box; font-family: {{a.t.mono}}; font-size: {{a.t.codeSize}}px; line-height: {{a.t.codeLh}}"><sc-for list="{{a.gt.diff}}" as="l" hint-placeholder-count="3"><div style="padding: 0 16px; white-space: pre-wrap; word-break: break-word; color: {{l.fg}}; background: {{l.bg}}">{{l.text}}</div></sc-for></div>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"app":{"editor":null},"$preview":{"width":1196,"height":728}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const a = this.props.app;
+    if (a) return { a };
+    return { a: { notReady: true, isFiles: false, isProcesses: false, isGit: false, bodyH: 728, t: { panel: '#1d1d21', text: '#ececf1', sub: '#b6b6c0', f13: 13 } } };
+  }
+}
+</script>
+</body>
+</html>
